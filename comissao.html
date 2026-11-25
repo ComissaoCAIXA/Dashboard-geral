@@ -80,10 +80,12 @@ tr.click{cursor:pointer}tr.click:hover{background:var(--wash)}
 .prog span{display:block;height:100%;background:var(--good)}
 .duas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .duas .card{margin-bottom:12px}
-.hb{display:grid;grid-template-columns:minmax(90px,auto) 1fr auto;gap:6px 10px;align-items:center;font-size:13px;margin-top:10px}
+.hb{display:grid;grid-template-columns:minmax(90px,max-content) minmax(60px,1fr) auto;gap:6px 10px;align-items:center;font-size:13px;margin-top:10px}
 .hb .tr{height:12px;background:var(--empty);border-radius:2px;overflow:hidden}
 .hb .tr span{display:block;height:100%;background:var(--good)}
-.hb .vl{font-variant-numeric:tabular-nums;white-space:nowrap}.hb .vl small{color:var(--muted)}
+.hb .vl{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+.hb .rt{max-width:180px;line-height:1.25}
+.hb .dt{grid-column:2/-1;margin-top:-4px;font-size:11.5px;color:var(--muted);line-height:1.3}
 .rolagem{max-height:360px;overflow:auto;padding-right:4px}
 .filtros-g{display:grid;grid-template-columns:2fr repeat(4,1fr);gap:8px;margin:12px 0}
 .filtros-a{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:12px 0}
@@ -729,7 +731,7 @@ const ROT_DET={unidades:'unidades',tbl1:'lista de aprovados',tbl2:'convocações
   panorama:'Panorama',conv:'Convocações',vagas:'Vagas e regras',docs2:'Documentos',celular:'Celular',tablet:'Tablet',computador:'Computador'};
 // barras horizontais (mesmo estilo da aba Grupo)
 const barrasMet=(itens,cor)=>{if(!itens.length)return '<p class="vazio" style="padding:10px 0">Ainda sem dados no período.</p>';const mx=Math.max(...itens.map(i=>i[1]),1);
-  return `<div class="hb">${itens.map(([r,v,s])=>`<span>${esc(r)}</span><span class="tr"><span style="width:${v/mx*100}%;background:${cor||'var(--s1)'}"></span></span><span class="vl">${nfm(v)}${s?` <small>${esc(s)}</small>`:''}</span>`).join('')}</div>`};
+  return `<div class="hb">${itens.map(([r,v,s])=>`<span class="rt">${esc(r)}</span><span class="tr"><span style="width:${v/mx*100}%;background:${cor||'var(--s1)'}"></span></span><span class="vl">${nfm(v)}</span>${s?`<span class="dt">${esc(s)}</span>`:''}`).join('')}</div>`};
 const pl=(n,um,varios)=>`${nfm(n)} ${Number(n)===1?um:varios}`;
 // Gráfico de colunas: visitantes por dia, desenhado na largura real do card (sem esticar texto nem barras).
 // Passe o mouse numa coluna para ver os detalhes do dia.
@@ -771,7 +773,7 @@ function desenharMetricas(){
   $('metDisp').innerHTML=barrasMet(por('visita').map(x=>[rot(x.detalhe),x.total]));
   $('metAbas').innerHTML=barrasMet(por('aba').map(x=>[rot(x.detalhe==='docs'?'docs2':x.detalhe),x.total]));
   const acoes=Object.keys(ROT_ACAO).map(k=>{const xs=por(k);if(!xs.length)return null;const t=xs.reduce((s,x)=>s+x.total,0);
-    const det=xs.length>1||xs[0].detalhe?xs.map(x=>`${rot(x.detalhe)} ${nfm(x.total)}`).join(' · '):'';return [ROT_ACAO[k],t,det]}).filter(Boolean).sort((a,b)=>b[1]-a[1]);
+    const det=xs.length>1?xs.map(x=>`${rot(x.detalhe)} ${nfm(x.total)}`).join(' · '):'';return [ROT_ACAO[k],t,det]}).filter(Boolean).sort((a,b)=>b[1]-a[1]);
   $('metAcoes').innerHTML=barrasMet(acoes,'var(--good)');
   $('metUF').innerHTML=barrasMet(por('filtro_estado').slice(0,10).map(x=>[NOME_UF[x.detalhe.toUpperCase()]||x.detalhe.toUpperCase(),x.total]));
   $('metNtc').innerHTML=barrasMet((m.noticias||[]).map(n=>[n.titulo,n.visualizacoes,n.publicado_em?dBR(n.publicado_em):'']),'var(--warn)');
