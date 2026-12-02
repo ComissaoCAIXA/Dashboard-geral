@@ -11,9 +11,9 @@
   try{const t=localStorage.getItem('tema');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}
 </script>
 <style>
-:root{--page:#fafaf8;--surface:#fff;--ink:#1c1c1a;--ink2:#4d4c48;--muted:#6b6a65;--border:#e6e5e0;--wash:rgba(42,120,214,.06);--s1:#2a78d6}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--page:#1e1f21;--surface:#25262a;--ink:#ecebe7;--ink2:#c6c5bf;--muted:#a3a29c;--border:#36373c;--wash:rgba(98,152,224,.12);--s1:#6a9ff0}}
-:root[data-theme="dark"]{--page:#1e1f21;--surface:#25262a;--ink:#ecebe7;--ink2:#c6c5bf;--muted:#a3a29c;--border:#36373c;--wash:rgba(98,152,224,.12);--s1:#6a9ff0}
+:root{--on-s1:#fff;--page:#fafaf8;--surface:#fff;--ink:#1c1c1a;--ink2:#4d4c48;--muted:#6b6a65;--border:#e6e5e0;--wash:rgba(42,120,214,.06);--s1:#2a78d6}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--page:#1e1f21;--surface:#25262a;--ink:#ecebe7;--ink2:#c6c5bf;--muted:#a3a29c;--border:#36373c;--wash:rgba(98,152,224,.12);--s1:#6a9ff0;--on-s1:#0e1520}}
+:root[data-theme="dark"]{--page:#1e1f21;--surface:#25262a;--ink:#ecebe7;--ink2:#c6c5bf;--muted:#a3a29c;--border:#36373c;--wash:rgba(98,152,224,.12);--s1:#6a9ff0;--on-s1:#0e1520}
 *{box-sizing:border-box}
 body{margin:0;background:var(--page);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-variant-numeric:tabular-nums}
 main{max-width:780px;margin:0 auto;padding:28px 16px 56px}
@@ -22,7 +22,7 @@ a{color:var(--s1)}
 h1{font-size:28px;line-height:1.2;margin:0 0 6px;font-weight:700;letter-spacing:-.02em}
 .sub{color:var(--muted);margin:0 0 24px;font-size:14px}
 .resumo{background:var(--surface);border:1px solid var(--border);border-radius:4px;padding:14px 18px;margin:0 0 28px}
-.resumo p{margin:0 0 6px}.resumo ul{margin:6px 0 0;padding-left:20px}
+.resumo p{margin:0 0 6px}.resumo-tit{font-size:16px;margin:0 0 6px}.resumo ul{margin:6px 0 0;padding-left:20px}
 h2{font-size:18px;font-weight:620;margin:32px 0 8px}
 p,li{color:var(--ink2)}
 ul{padding-left:20px}li{margin-bottom:6px}
@@ -31,33 +31,81 @@ th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--border);ver
 th{font-size:13px;color:var(--muted);font-weight:600}
 tr:last-child td{border-bottom:0}
 .nota{font-size:13.5px;color:var(--muted)}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+h2[id],section[id]{scroll-margin-top:16px}
+.voltar{min-height:44px;display:inline-flex;align-items:center}
+.iniciais{border:1px solid var(--border);border-radius:4px;padding:16px 18px;margin:0 0 28px;background:var(--surface)}
+.iniciais h2{margin:0 0 6px}
+.iniciais p{margin:0 0 14px}
+.botao{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:3px;background:var(--s1);color:var(--on-s1);font-weight:600;font-size:15px;text-decoration:none}
+.botao:hover{filter:brightness(1.08)}
+a:focus-visible{outline:2px solid var(--s1);outline-offset:2px;border-radius:2px}
+.indice{margin:0 0 8px}
+.indice summary{font-size:14px;font-weight:600;color:var(--muted);cursor:pointer;min-height:44px;display:flex;align-items:center;gap:6px;list-style:none}
+.indice summary::-webkit-details-marker{display:none}
+.indice summary::before{content:"";width:7px;height:7px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(-45deg);transition:transform .2s}
+.indice details[open] summary::before{transform:rotate(45deg)}
+.indice summary span{font-weight:400}
+.voltar-fim{margin:20px 0 0}
+@media (prefers-reduced-motion:reduce){.indice summary::before{transition:none}}
+.indice ol{margin:0;padding-left:22px;columns:2;column-gap:32px}
+.indice li{margin:0;break-inside:avoid}
+.indice a{display:inline-block;padding:3px 0;text-underline-offset:3px}
+@media (max-width:620px){.indice ol{columns:1}.indice a{padding:10px 0}.botao{width:100%;justify-content:center}}
 @media (max-width:620px){h1{font-size:24px}table,thead,tbody,tr,th,td{display:block}thead{display:none}tr{border-bottom:1px solid var(--border);padding:8px 12px}td{border:0;padding:2px 0}td:first-child{font-weight:600;color:var(--ink)}
   .t-dados td:nth-child(2)::before{content:"De onde vem: ";color:var(--muted)}.t-dados td:nth-child(3)::before{content:"No painel: ";color:var(--muted)}}
 </style>
 </head>
 <body>
 <main>
-  <a class="voltar" href="./">← Voltar ao painel</a>
+  <a class="voltar" id="voltar" href="./">← Voltar ao painel</a>
   <h1>Privacidade</h1>
-  <p class="sub">Como o painel dos aprovados do Concurso CAIXA 2026 (Arquiteto, Engenharias e Medicina do Trabalho) usa dados pessoais. Atualizado em 26/10/2026.</p>
+  <p class="sub">Como o painel dos aprovados do Concurso CAIXA 2026 (Arquiteto, Engenharias e Medicina do Trabalho) usa dados pessoais. Atualizado em 02/12/2026.</p>
 
   <div class="resumo">
-    <p><b>Em resumo</b></p>
+    <h2 class="resumo-tit">Em resumo</h2>
     <ul>
       <li>O painel mostra dados que já são públicos na homologação do resultado no Diário Oficial da União, mais as convocações que os próprios aprovados informam.</li>
       <li>Número de inscrição, WhatsApp, e-mail e observações <b>nunca</b> aparecem no painel: só a comissão vê.</li>
-      <li>Você pode pedir para aparecer só pelas iniciais, corrigir um dado ou retirar uma informação que enviou, pelo <a href="./#contato">Fale com a comissão</a>.</li>
+      <li>Você pode pedir para <a href="#iniciais">aparecer só pelas iniciais</a>, corrigir um dado ou retirar uma informação que enviou, pelo <a href="./#contato">Fale com a comissão</a>.</li>
+      <li>O painel não aparece nas buscas do Google.</li>
     </ul>
   </div>
 
-  <h2>Quem é responsável</h2>
+  <section class="iniciais" id="iniciais" aria-labelledby="iniciaisTit">
+    <h2 id="iniciaisTit">Quer aparecer só pelas iniciais?</h2>
+    <p>Peça pelo Fale com a comissão: o link abaixo já abre o formulário com o assunto escolhido. Informe o nome como está na homologação, o cargo e o polo. Em até <b>2 dias</b> a comissão troca o seu nome pelas iniciais em todo o painel e responde no e‑mail que você informar.</p>
+    <a class="botao" href="./?assunto=iniciais#contato">Pedir para aparecer só pelas iniciais</a>
+  </section>
+
+  <nav class="indice" aria-label="Nesta página">
+   <details id="indiceBox" open>
+    <summary>Nesta página <span>(11 seções)</span></summary>
+    <ol>
+      <li><a href="#responsavel">Quem é responsável</a></li>
+      <li><a href="#dados">Quais dados usamos e de onde vêm</a></li>
+      <li><a href="#finalidade">Para que usamos</a></li>
+      <li><a href="#base-legal">Por que podemos usar esses dados</a></li>
+      <li><a href="#onde">Onde os dados ficam e quem tem acesso</a></li>
+      <li><a href="#prazos">Por quanto tempo</a></li>
+      <li><a href="#direitos">Seus direitos</a></li>
+      <li><a href="#buscas">Buscas na internet</a></li>
+      <li><a href="#seguranca">Segurança</a></li>
+      <li><a href="#cookies">Cookies e armazenamento no navegador</a></li>
+      <li><a href="#mudancas">Mudanças</a></li>
+    </ol>
+   </details>
+  </nav>
+
+  <h2 id="responsavel">Quem é responsável</h2>
   <p>O painel é uma iniciativa voluntária e independente da Comissão de Aprovados do concurso, formada por aprovados que aparecem na seção "Membros da Comissão de Aprovados", no rodapé do painel. Não tem vínculo com a CAIXA nem com a banca. A comissão é responsável pelos dados tratados no painel e atende pedidos sobre eles pelo <a href="./#contato">Fale com a comissão</a>.</p>
 
-  <h2>Quais dados usamos e de onde vêm</h2>
+  <h2 id="dados">Quais dados usamos e de onde vêm</h2>
   <table class="t-dados">
     <thead><tr><th>Dado</th><th>De onde vem</th><th>Aparece no painel?</th></tr></thead>
     <tbody>
-      <tr><td>Nome, cargo, polo, modalidade de concorrência (ampla concorrência ou cota), nota e classificação</td><td>Homologação do resultado final (Edital nº 4/2025/NS, DOU de 26/05/2026)</td><td>Sim. O nome aparece completo, ou só pelas iniciais se você pedir.</td></tr>
+      <tr><td>Nome, cargo, polo, modalidade de concorrência (ampla concorrência ou cota), nota e classificação</td><td>Homologação do resultado final: Edital nº 4/2025/NS, de 25/05/2026, publicado no Diário Oficial da União de 26/05/2026 (seção 3), que traz o resultado final do concurso do Edital nº 01/2025/NS</td><td>Sim. O nome aparece completo, ou só pelas iniciais se você pedir.</td></tr>
       <tr><td>Situação da convocação (convocado, data, posse, desistência) e indicação de final da fila</td><td>Relatórios da CAIXA e informações enviadas pelos próprios aprovados, conferidas pela comissão</td><td>Sim, depois que a comissão confere com você.</td></tr>
       <tr><td>Número de inscrição</td><td>Homologação</td><td>Não. Serve só para localizar seus dados no formulário.</td></tr>
       <tr><td>WhatsApp e nome no WhatsApp</td><td>Você, ao pedir entrada no grupo</td><td>Não. É apagado na análise do pedido ou em até 24 horas.</td></tr>
@@ -67,7 +115,7 @@ tr:last-child td{border-bottom:0}
     </tbody>
   </table>
 
-  <h2>Para que usamos</h2>
+  <h2 id="finalidade">Para que usamos</h2>
   <ul>
     <li>Acompanhar as convocações do concurso e mostrar, de forma organizada, quem já foi chamado e quem aguarda.</li>
     <li>Simular a ordem de convocação de cada cargo e estado, com base no edital.</li>
@@ -77,10 +125,10 @@ tr:last-child td{border-bottom:0}
   </ul>
   <p>Os dados não são vendidos, cedidos nem usados para outra finalidade.</p>
 
-  <h2>Por que podemos usar esses dados</h2>
+  <h2 id="base-legal">Por que podemos usar esses dados</h2>
   <p>Os dados da homologação foram tornados públicos pela administração para dar transparência ao concurso. O painel os usa para a mesma finalidade, o acompanhamento do concurso pelos próprios aprovados, como prevê a Lei Geral de Proteção de Dados para dados de acesso público (Lei nº 13.709/2018, art. 7º, §§ 3º e 7º). O que você envia pelos formulários (convocação, desistência, final da fila, WhatsApp, mensagens) é usado com o seu consentimento, dado ao enviar, e só para o fim indicado em cada formulário. Você pode retirar o consentimento a qualquer momento.</p>
 
-  <h2>Onde os dados ficam e quem tem acesso</h2>
+  <h2 id="onde">Onde os dados ficam e quem tem acesso</h2>
   <table>
     <thead><tr><th>Serviço</th><th>O que guarda</th></tr></thead>
     <tbody>
@@ -92,7 +140,7 @@ tr:last-child td{border-bottom:0}
     </tbody>
   </table>
 
-  <h2>Por quanto tempo</h2>
+  <h2 id="prazos">Por quanto tempo</h2>
   <ul>
     <li><b>WhatsApp:</b> apagado quando a comissão analisa o pedido de entrada no grupo, ou em no máximo 24 horas.</li>
     <li><b>Mensagens do Fale com a comissão:</b> apagadas do banco depois de 6 meses.</li>
@@ -102,27 +150,47 @@ tr:last-child td{border-bottom:0}
     <li><b>Contadores de uso:</b> não têm dados pessoais.</li>
   </ul>
 
-  <h2>Seus direitos</h2>
+  <h2 id="direitos">Seus direitos</h2>
   <p>Você pode, a qualquer momento:</p>
   <ul>
     <li>saber quais dados seus o painel usa;</li>
     <li>corrigir um dado errado;</li>
-    <li>pedir para aparecer no painel <b>só pelas iniciais</b>;</li>
+    <li>pedir para aparecer no painel <b>só pelas iniciais</b> (<a href="#iniciais">veja como</a>);</li>
     <li>retirar uma informação que você enviou (por exemplo, a indicação de final da fila ou de que pretende desistir);</li>
     <li>pedir a exclusão dos dados que você enviou pelos formulários.</li>
   </ul>
   <p>Basta pedir pelo <a href="./#contato">Fale com a comissão</a> ou pelo formulário de solicitações. Os dados da homologação continuam públicos no Diário Oficial da União, independentemente do painel.</p>
 
-  <h2>Segurança</h2>
+  <h2 id="buscas">Buscas na internet</h2>
+  <p>O painel não aparece nas buscas do Google: pedimos aos buscadores para não incluí-lo, para que o seu nome não seja encontrado por aqui. A homologação no Diário Oficial da União continua pública e pode aparecer nas buscas, independentemente do painel.</p>
+
+  <h2 id="seguranca">Segurança</h2>
   <p>O banco só libera ao público as informações que aparecem no painel. A área da comissão exige login por e-mail e só aceita e-mails cadastrados, e toda alteração fica registrada com quem fez. Os formulários têm limite de tentativas, que não guarda o seu IP. O site só carrega código de fontes verificadas, e a cópia de segurança do banco é criptografada.</p>
 
-  <h2>Cookies e armazenamento no navegador</h2>
+  <h2 id="cookies">Cookies e armazenamento no navegador</h2>
   <p>O painel não usa cookies. Ele guarda no seu navegador apenas preferências e lembretes que ficam no seu aparelho: o tema claro ou escuro, as notícias e novidades já vistas, se você já fez o tour, as marcações do checklist de documentos e a data da sua última visita (usada só para contar visitantes por dia, sem identificar você). Você pode apagar isso limpando os dados do site no navegador.</p>
 
-  <h2>Mudanças</h2>
+  <h2 id="mudancas">Mudanças</h2>
   <p>Este aviso pode ser atualizado quando o painel mudar. A data da última atualização fica no topo da página.</p>
 
   <p class="nota">Dúvidas sobre privacidade? Fale com a comissão pelo <a href="./#contato">formulário de contato</a>.</p>
+  <a class="voltar voltar-fim" href="./">← Voltar ao painel</a>
 </main>
+<script>
+  // Índice: rola até a seção sem criar entradas no histórico (assim "Voltar" do navegador sai da página)
+  document.querySelectorAll('a[href^="#"]').forEach(l=>l.addEventListener('click',e=>{const alvo=document.querySelector(l.getAttribute('href'));if(!alvo)return;
+    e.preventDefault();alvo.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});history.replaceState(history.state,'',l.getAttribute('href'));
+    const h=alvo.matches('h2')?alvo:alvo.querySelector('h2');if(h){h.tabIndex=-1;h.focus({preventScroll:true})}}));
+  // Aberta por um formulário (em outra aba): "Voltar" fecha esta aba e o formulário continua preenchido na anterior
+  if(matchMedia('(max-width:620px)').matches)document.getElementById('indiceBox').open=false;
+  (()=>{if(new URLSearchParams(location.search).get('de')!=='form')return;
+    document.querySelectorAll('.voltar').forEach(v=>{v.textContent='← Voltar ao formulário';
+    v.addEventListener('click',e=>{e.preventDefault();
+      // 1º fecha a aba (o formulário está na aba anterior); se o navegador não deixar, volta pelo histórico ou abre o painel
+      window.close();
+      setTimeout(()=>{let doPainel=false;try{doPainel=new URL(document.referrer).origin===location.origin}catch(_){}
+        if(doPainel&&history.length>1){const h=location.href;history.back();setTimeout(()=>{if(location.href===h)location.href='./'},300)}
+        else location.href='./'},250)})})})();
+</script>
 </body>
 </html>

@@ -17,8 +17,8 @@
   color-scheme:light;
   --page:#f9f9f7;--surface:#fcfcfb;--ink:#0b0b0b;--ink2:#52514e;--muted:#898781;
   --grid:#e1e0d9;--axis:#c3c2b7;--border:rgba(11,11,11,.10);--empty:#ecebe6;
-  --s1:#2a78d6;--s2:#eb6834;--s3:#1baf7a;--neutral:#c3c2b7;
-  --r1:#cde2fb;--r2:#9ec5f4;--r3:#6da7ec;--r4:#3987e5;--r5:#256abf;--r6:#184f95;
+  --s1:#2470cc;--s2:#eb6834;--s3:#1baf7a;--neutral:#c3c2b7;
+  --r1:#e3f1f2;--r2:#bfdfe2;--r3:#8cc3c9;--r4:#559fa8;--r5:#2d7b86;--r6:#155660;
   --wash:rgba(42,120,214,.08);
   --s4:#4a3aa7;--s5:#eda100;--good:#006300;--bad:#d03b3b;
   --g1:#1baf7a;--g2:#eb6834;--g3:#eda100;--g4:#4a3aa7;--g5:#e87ba4;
@@ -30,7 +30,7 @@
     color-scheme:dark;
     --page:#0d0d0d;--surface:#1a1a19;--ink:#fff;--ink2:#c3c2b7;--muted:#898781;
     --grid:#2c2c2a;--axis:#383835;--border:rgba(255,255,255,.10);--empty:#262624;
-    --s1:#3987e5;--s2:#d95926;--s3:#199e70;--neutral:#5a5955;
+    --s1:#4c94ec;--s2:#d95926;--s3:#20ad7b;--neutral:#5a5955;
     --wash:rgba(57,135,229,.14);
     --s4:#9085e9;--s5:#c98500;--good:#0ca30c;--bad:#e66767;
     --g1:#199e70;--g2:#d95926;--g3:#c98500;--g4:#9085e9;--g5:#d55181;
@@ -41,7 +41,7 @@
   color-scheme:dark;
   --page:#0d0d0d;--surface:#1a1a19;--ink:#fff;--ink2:#c3c2b7;--muted:#898781;
   --grid:#2c2c2a;--axis:#383835;--border:rgba(255,255,255,.10);--empty:#262624;
-  --s1:#3987e5;--s2:#d95926;--s3:#199e70;--neutral:#5a5955;
+  --s1:#4c94ec;--s2:#d95926;--s3:#20ad7b;--neutral:#5a5955;
   --wash:rgba(57,135,229,.14);
   --s4:#9085e9;--s5:#c98500;--good:#0ca30c;--bad:#e66767;
   --g1:#199e70;--g2:#d95926;--g3:#c98500;--g4:#9085e9;--g5:#d55181;
@@ -874,8 +874,8 @@ main .card .seg button{padding-top:0;padding-bottom:0;display:inline-flex;align-
   /* cadeias de reversão: rótulo numa linha, cadeia logo abaixo */
   .rev>div{gap:2px 0;margin-bottom:4px}
   .rev .rl{width:100%;margin-bottom:3px;font-weight:600}
-  .rev .mod{margin:2px 1px;min-width:0;padding:1px 5px 1px 4px;gap:3px;font-size:11px}
-  .rev>div{font-size:10.5px}
+  .rev .mod{margin:2px 1px;min-width:0;padding:1px 5px 1px 4px;gap:3px;font-size:12px}
+  .rev>div{font-size:12px}
   .regra{padding-left:46px}
   /* quadro de vagas: um cartão por estado */
   .tw .quadro tr.qgrupo{display:block;border:0;padding:14px 2px 4px;margin:0}
@@ -1088,8 +1088,8 @@ header .tema.rot-btn:hover,header .tema.tour-btn:hover{border-color:var(--s1);co
 .tour-convite button.sim{background:var(--s1);border-color:var(--s1);color:#fff}
 /* ===== Visual minimalista (dez/2026): menos caixas, sombras, ícones e cor; a estrutura do painel não muda ===== */
 :root{--page:#fafaf8;--surface:#fff;--ink:#1c1c1a;--ink2:#4d4c48;--muted:#6b6a65;--grid:#ebeae5;--axis:#cfcec7;--border:#e6e5e0;--empty:#efeee9;--shadow:none;--bar-bg:rgba(250,250,248,.94);--wash:rgba(42,120,214,.06)}
-@media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])){--page:#1e1f21;--surface:#25262a;--ink:#ecebe7;--ink2:#c6c5bf;--muted:#a3a29c;--grid:#33343a;--axis:#46474d;--border:#36373c;--empty:#303136;--bar-bg:rgba(30,31,33,.94);--wash:rgba(98,152,224,.12);--r1:#2f4058;--r2:#34547e;--r3:#3b6aa3;--r4:#4a84c7;--r5:#6fa1df;--r6:#a3c4ee;--neutral:#55565b;--bad:#ef8a8a}}
-:root[data-theme="dark"]{--page:#1e1f21;--surface:#25262a;--ink:#ecebe7;--ink2:#c6c5bf;--muted:#a3a29c;--grid:#33343a;--axis:#46474d;--border:#36373c;--empty:#303136;--bar-bg:rgba(30,31,33,.94);--wash:rgba(98,152,224,.12);--r1:#2f4058;--r2:#34547e;--r3:#3b6aa3;--r4:#4a84c7;--r5:#6fa1df;--r6:#a3c4ee;--neutral:#55565b;--bad:#ef8a8a}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])){--page:#1e1f21;--surface:#25262a;--ink:#ecebe7;--ink2:#c6c5bf;--muted:#a3a29c;--grid:#33343a;--axis:#46474d;--border:#36373c;--empty:#303136;--bar-bg:rgba(30,31,33,.94);--wash:rgba(98,152,224,.12);--r1:#213538;--r2:#29494d;--r3:#31636a;--r4:#428791;--r5:#71b1ba;--r6:#a9d6dc;--neutral:#55565b;--bad:#ef8a8a}}
+:root[data-theme="dark"]{--page:#1e1f21;--surface:#25262a;--ink:#ecebe7;--ink2:#c6c5bf;--muted:#a3a29c;--grid:#33343a;--axis:#46474d;--border:#36373c;--empty:#303136;--bar-bg:rgba(30,31,33,.94);--wash:rgba(98,152,224,.12);--r1:#213538;--r2:#29494d;--r3:#31636a;--r4:#428791;--r5:#71b1ba;--r6:#a9d6dc;--neutral:#55565b;--bad:#ef8a8a}
 body{font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
 ::selection{background:color-mix(in srgb,var(--s1) 22%,transparent)}
 /* Cabeçalho: só o título; sem ícone colorido */
@@ -1097,7 +1097,7 @@ header .logo,body.sobrio header .logo{display:block;width:72px;height:72px;backg
 header .logo svg{display:block;width:72px;height:72px;filter:drop-shadow(0 1px 1.5px rgba(0,0,0,.18))}
 @media (max-width:620px){header .logo,body.sobrio header .logo{width:56px;height:56px;margin:-4px 0}header .logo svg{width:56px;height:56px}}
 header h1{font-size:21px;font-weight:650;letter-spacing:-.015em}
-header p{font-size:13.5px;color:var(--muted);max-width:72ch}
+header p{font-size:13.5px;color:var(--muted);}
 body.sobrio header .tema,header .tema,header .acao{border-color:transparent;background:transparent;box-shadow:none}
 body.sobrio header .tema:hover,header .tema:hover,header .acao:hover{background:var(--empty);border-color:transparent}
 /* Abas: texto com sublinhado; nada de botão azul cheio */
@@ -1163,7 +1163,7 @@ header h1{text-wrap:balance}
 .in-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 48px;padding:32px 32px 30px;align-items:start}
 @media (max-width:900px){.in-card{grid-template-columns:minmax(0,1fr);padding:22px 18px}}
 .inicio h2#inTit{display:block;font-size:clamp(26px,3vw,34px);font-weight:700;letter-spacing:-.02em;line-height:1.15;margin:0;text-wrap:balance}
-.in-sub{margin:10px 0 18px;color:var(--ink2);font-size:15px;line-height:1.5;max-width:52ch}
+.in-sub{margin:10px 0 18px;color:var(--ink2);font-size:15px;line-height:1.5;}
 .inicio input.busca-grande{width:100%!important;height:52px!important;font-size:16.5px!important;padding-left:40px;background-position:13px 50%;background-size:17px 17px}
 .in-dica{margin:8px 0 0;font-size:12.5px;color:var(--muted)}
 .in-res{min-width:0}
@@ -1421,8 +1421,104 @@ footer .aviso-legal{background:none;padding:0;color:var(--muted)}
 footer .aviso-legal b{color:var(--ink2)}
 footer .membros{border-top-color:var(--border)}
 footer .membros h3{text-transform:none;letter-spacing:0;font-size:13px;font-weight:620;color:var(--ink)}
+/* Fase 4: da página inicial para a fila sem perder o contexto */
+.fila-card .hd{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:flex-start;justify-content:space-between}
+.fila-acoes{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;font-size:13px}
+.fila-voltaini,.fila-link{background:none;border:0;padding:6px 0;min-height:32px;font:inherit;font-size:13px;color:var(--ink2);text-decoration:underline;text-decoration-color:var(--border);text-underline-offset:3px;cursor:pointer}
+.fila-voltaini::before{content:"← "}
+.fila-voltaini:hover,.fila-link:hover{color:var(--s1);text-decoration-color:currentColor}
+.fila-voltaini:focus-visible,.fila-link:focus-visible{outline:2px solid var(--s1);outline-offset:2px;border-radius:2px}
+.fila-link-ok{flex-basis:100%;color:var(--muted);font-size:12.5px}
+.fila-link-ok:empty{display:none}
+.fila-url{user-select:all;word-break:break-all;color:var(--ink)}
+.proximas li.achado{outline:2px solid var(--s1);outline-offset:1px;border-radius:3px}
+.proximas li.achado .quem{font-weight:650;color:var(--ink)}
+@media (max-width:620px){.fila-voltaini,.fila-link{min-height:44px}}
+/* Rodapé: uma linha de links e, abaixo, crédito, aviso legal e membros (sempre visíveis) */
+footer{display:block}
+footer .rod-linha{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 20px}
+footer .rod-id{margin:0;color:var(--muted);font-size:13px}
+footer .rod-id b{color:var(--ink);font-weight:600}
+footer .rod-nome{color:var(--ink2);font-weight:400}
+footer .rod-id .rod-desc{display:block;margin-top:2px}
+footer .rod-id .rod-cargo{white-space:nowrap}
+footer .rod-id .rod-cargo::before{content:none!important}
+footer .rodape-acoes{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px;margin-left:auto}
+footer .rodape-acoes .rbtn{margin-right:2px}
+footer .rlink{background:none;border:0;padding:6px 0;font:inherit;font-size:13px;color:var(--ink2);text-decoration:underline;text-decoration-color:var(--border);text-underline-offset:3px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;min-height:32px}
+footer .rlink:hover{color:var(--s1);text-decoration-color:currentColor}
+footer .rlink:focus-visible{outline:2px solid var(--s1);outline-offset:2px;border-radius:2px}
+footer .rod-tgl .seta{width:7px;height:7px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .2s}
+footer .rod-tgl[aria-expanded="true"] .seta{transform:translateY(1px) rotate(-135deg)}
+footer .rod-sobre{margin-top:16px;padding-top:16px;border-top:1px solid var(--border);display:grid;gap:14px}
+footer .rod-sobre[hidden]{display:none}
+footer .rod-sobre #foot{max-width:none;text-align:left;font-size:12px}
+footer .rod-sobre .membros{border-top:0;padding-top:0;margin-top:0}
+footer .rod-legal{border-top:1px solid var(--border);padding-top:14px;display:grid;gap:6px}
+footer .rod-legal .aviso-legal{line-height:1.55}
+footer .aviso-legal a{color:var(--ink2);text-decoration-color:var(--border);text-underline-offset:3px}
+footer .aviso-legal a:hover{color:var(--s1);text-decoration-color:currentColor}
+footer .rod-legal #foot{margin-top:4px;color:var(--muted)}
+@media (max-width:620px){
+  footer .rodape-acoes{margin-left:0;width:100%;gap:4px 16px}
+  footer .rodape-acoes .rbtn{flex:1 1 100%;justify-content:center;height:44px}
+  footer .rlink{min-height:44px}
+}
+@media (prefers-reduced-motion:reduce){footer .rod-tgl .seta{transition:none}}
+/* Fase 1 (dez/2026): contraste e leitura */
+.p-vi,.p-cr,.p-ok,.p-na,.p-des{color:var(--ink2)!important}
+.p-vi::before{background:var(--s1)}.p-cr::before{background:var(--s2)}.p-ok::before{background:var(--s3)}.p-des::before{background:var(--bad)}
+:root[data-theme="dark"] :is(.btn:not(.sec),.fv-play,.fv-play:hover,.cotas button[aria-pressed="true"],.filtbtn b,.ntc-destaque .nd-pe button.ok,.ntc-nova,.ntc-filtros button[aria-pressed="true"],.tour-pop button.prox,.tour-convite button.sim){color:#0e1520}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])) :is(.btn:not(.sec),.fv-play,.fv-play:hover,.cotas button[aria-pressed="true"],.filtbtn b,.ntc-destaque .nd-pe button.ok,.ntc-nova,.ntc-filtros button[aria-pressed="true"],.tour-pop button.prox,.tour-convite button.sim){color:#0e1520}}
+.levas small,.seg button small{font-size:inherit}
+.doc-resp{border:0;padding:0;margin-top:12px}
+.card .aviso{border:0;border-top:1px solid var(--border);border-radius:0!important;padding:12px 0 0}
+.un-fonte{font-size:12px}
+.ff-tgl:has(input:disabled){opacity:1}.ff-tgl:has(input:disabled)>span>b{color:var(--muted)}
 /* Seis abas no celular: a faixa rola de lado em vez de estourar a página */
 @media (max-width:620px){.bar{flex-wrap:wrap}body.sobrio .tabs,.tabs{flex:1 1 100%;max-width:100%;min-width:0;overflow-x:auto;overflow-y:hidden;flex-wrap:nowrap;scrollbar-width:none;-webkit-overflow-scrolling:touch}.tabs::-webkit-scrollbar{display:none}body.sobrio .tabs button,.tabs button{padding:10px 6px;flex:none}}
+/* Fase 5: leitura no celular. Texto corrido em 15 px, texto de apoio em 14 px, nada abaixo de 12 px;
+   todo alvo de toque com pelo menos 44 px de altura (ou área de toque ampliada nos ícones pequenos) */
+@media (max-width:620px){
+  :root{--ctl:44px;--ctl-sm:44px}
+  /* texto corrido */
+  .regra p,.faq p,.faq-ol li,.doc .d p,.d>p,.aviso-topo p,.doc-resp,.aviso,.aviso-curto,.como-feita p,.como-feita li,.in-frase,main .card>p,.regras-grid p,.entra>.aviso{font-size:15px;line-height:1.55}
+  /* texto de apoio */
+  .note,p.note,span.note,small.note,.q>small,.q>span,.doc-fonte,.fn-s,.fn-l,.rod-id,.rod-id b,footer .rlink,.opc>label,.perfil .opc label,.un-lista>button,.un-macros>button,.seg>button,main .card .seg button,.pager,.pager>button,.msort,.legend>span,.pst-leg-cores>span,.s>span,.it>span.lb,.it>span.vl,.top>span.l,.l>span.nw,.maptg>label.tgl,.doc-grupo>p.note,.proximas .quem,.mc-expl,.pos-card .note,.in-quem span,footer .rbtn,.pdfbtn,#filtbtn,.acao,.mais-det,.fila-link,.fila-voltaini{font-size:14px}
+  .faq summary,.regras summary,.aviso-topo summary,.duplos>summary,.mc-base summary,.doc-grupo>h3{font-size:15px}
+  td,th{font-size:13.5px}
+  /* piso de 12 px para etiquetas curtas */
+  .pill,.tg,.vl>small,.un-it>small,small,.ramp>span,.rchip,.tabs>button,span.sm-only{font-size:max(12px,1em)}
+  .pill,.tg{font-size:12px}
+  .tabs>button{font-size:13px}
+  /* alvos de toque */
+  .tabs>button,header .acao,header .tema,#menuBtn,#ntcBtn,#tourBtn,#novidBtn,#tema{min-height:44px}
+  .seg>button,main .card .seg button,.pager>button,.un-macros>button,.rchip{min-height:44px}
+  .un-lista>button{min-height:44px}
+  input[type=search],input[type=text],input[type=email],input[type=tel],select,textarea{min-height:44px;font-size:16px}
+  .perfil .opc label{height:auto;min-height:44px}
+  .doc input{width:22px;height:22px}
+  .ff-tgl{min-height:44px;align-items:center}
+  .tgl{min-height:44px}
+  .faq summary,.regras summary,.aviso-topo summary,.duplos>summary,.mc-base summary{padding-block:11px}
+  /* ícones pequenos: o desenho continua do mesmo tamanho; a área de toque cresce */
+  .ajuda{position:relative}
+  .ajuda::after{content:"";position:absolute;inset:-13px}
+  /* reforço: estas regras perdiam para seletores mais específicos do tema */
+  main td,main th{font-size:13.5px!important}
+  main .pill,main .tg,main .tag-rev,main .mod,.pst-col>header>span{font-size:12px!important}
+  body .tabs>button{font-size:13px!important}
+  .q>small,.t>i,.rod-id>span,.top>span.l,.ramp>span,.un-leg>span,.in-dica,.px-tit,.lv-tit,.pst-trilho-t>span,a.fd-ajuda,#pstLeg,.pst-leg,.doc-vazio,.ff-tgl b,span.rl,#inResumo{font-size:14px!important}
+  #inPainel,.in-ver{min-height:44px}
+  /* títulos acima do texto corrido, para a hierarquia não achatar */
+  main .card h2,main section>h2,.hd h2{font-size:18px;line-height:1.3}
+  main .card h3,.doc-grupo>h3{font-size:16px}
+  main .doc .tg{padding:3px 8px}
+}
+/* Ajustes do critique de 02/12: placeholders legíveis no tema escuro, nota de privacidade com linha curta, títulos equilibrados */
+input::placeholder,textarea::placeholder{color:var(--muted);opacity:1}
+h2,h3{text-wrap:balance}
+.in-aviso a,.in-frase a{color:inherit;text-underline-offset:2px}
 </style>
 </head>
 <body class="resumo sobrio">
@@ -1482,7 +1578,7 @@ footer .membros h3{text-transform:none;letter-spacing:0;font-size:13px;font-weig
       <div class="in-busca">
         <h2 id="inTit">Quando você vai ser chamado?</h2>
         <p class="in-sub">Digite seu nome para ver em qual chamada você seria convocado no seu cargo e polo, pela simulação da comissão.</p>
-        <input type="search" class="busca-lista busca-grande" id="inQ" placeholder="Nome e sobrenome, sem precisar de acento" aria-labelledby="inTit" autocomplete="off">
+        <input type="search" class="busca-lista busca-grande" id="inQ" placeholder="Seu nome, sem acento" aria-labelledby="inTit" autocomplete="off">
         <p class="in-dica">A busca olha todos os cargos e estados. Nada do que você digita é guardado.</p>
       </div>
       <div id="inRes" class="in-res" aria-live="polite"></div>
@@ -1562,14 +1658,14 @@ footer .membros h3{text-transform:none;letter-spacing:0;font-size:13px;font-weig
     </div>
     <div class="row r-3">
       <div class="card"><div class="hd"><h2>Andamento por cargo</h2></div><div id="cargo2"></div>
-        <div class="legend"><span><i style="background:var(--s3)"></i>Convocado</span><span><i style="background:var(--s1)"></i>Vaga imediata aguardando</span><span><i style="background:var(--neutral)"></i>Cadastro reserva</span></div></div>
+        <div class="legend"><span><i style="background:var(--s3)"></i>Convocado</span><span><i style="background:var(--s1)"></i>Vaga imediata aguardando</span><span><i style="background:var(--s2)"></i>Cadastro reserva</span></div></div>
       <div class="card" data-det><div class="hd"><h2>Andamento por macrorregião</h2></div><div id="macro2"></div>
-        <div class="legend"><span><i style="background:var(--s3)"></i>Convocado</span><span><i style="background:var(--s1)"></i>Vaga imediata aguardando</span><span><i style="background:var(--neutral)"></i>Cadastro reserva</span></div></div>
+        <div class="legend"><span><i style="background:var(--s3)"></i>Convocado</span><span><i style="background:var(--s1)"></i>Vaga imediata aguardando</span><span><i style="background:var(--s2)"></i>Cadastro reserva</span></div></div>
       <div class="card" data-det><div class="hd"><div><h2>Andamento por cota</h2><p class="note">Ordem prevista: PcD → AC → PN/PI/PQ, alternando</p></div></div><div id="cota2"></div>
-        <div class="legend"><span><i style="background:var(--s3)"></i>Convocado</span><span><i style="background:var(--s1)"></i>Vaga imediata aguardando</span><span><i style="background:var(--neutral)"></i>Cadastro reserva</span></div></div>
+        <div class="legend"><span><i style="background:var(--s3)"></i>Convocado</span><span><i style="background:var(--s1)"></i>Vaga imediata aguardando</span><span><i style="background:var(--s2)"></i>Cadastro reserva</span></div></div>
     </div>
     <div class="card" data-det style="margin-bottom:12px"><div class="hd"><div><h2>Notas de quem já foi convocado</h2><p class="note">Cada ponto é uma pessoa · só cargos com informação de convocação</p></div></div><div id="strip2"></div>
-      <div class="legend"><span><i style="background:var(--s3)"></i>Convocado</span><span><i style="background:var(--s1)"></i>Vaga imediata aguardando</span><span><i style="background:var(--neutral)"></i>Cadastro reserva</span></div></div>
+      <div class="legend"><span><i style="background:var(--s3)"></i>Convocado</span><span><i style="background:var(--s1)"></i>Vaga imediata aguardando</span><span><i style="background:var(--s2)"></i>Cadastro reserva</span></div></div>
     <div class="card" style="margin-bottom:12px">
       <div class="hd"><div><h2>O que as convocações mostraram até agora</h2>
         <p class="note">Observações da comissão, feitas com base no estudo dos relatórios nominais de convocação da CAIXA e das convocações de cada leva.</p></div></div>
@@ -1603,12 +1699,13 @@ footer .membros h3{text-transform:none;letter-spacing:0;font-size:13px;font-weig
     <!-- 1. Minha posição -->
     <div class="card fila-card">
       <div class="hd"><div><h2>Fila por cargo e estado</h2>
-        <p class="note">Escolha o cargo e o estado para ver a ordem das chamadas. Para achar só a sua posição, a <a href="./" class="ir-inicio">página inicial</a> busca em todos os cargos.</p></div></div>
+        <p class="note">Escolha o cargo e o estado para ver a ordem das chamadas. Para achar só a sua posição, a <a href="./" class="ir-inicio">página inicial</a> busca em todos os cargos.</p></div>
+        <div class="fila-acoes"><a href="./" class="ir-inicio fila-voltaini" id="filaVoltaIni" hidden>Voltar ao seu resultado</a><button type="button" class="fila-link" id="filaLink">Copiar link desta fila</button><span class="fila-link-ok" id="filaLinkOk" role="status"></span></div></div>
       <div class="fila-ctl">
         <div class="seg" id="filaModo" role="group" aria-label="Tipo de simulação" data-det><button data-v="real" aria-pressed="true">Com os aprovados</button><button data-v="livre" aria-pressed="false">Montar um cenário</button></div>
         <select id="filaCargo" aria-label="Cargo"></select>
         <select id="filaUF" aria-label="Estado"></select>
-        <input type="search" id="filaBusca" class="busca-lista busca-grande" placeholder="Procure seu nome (sem precisar de acento)" aria-label="Procurar um nome na fila" autocomplete="off">
+        <input type="search" id="filaBusca" class="busca-lista busca-grande" placeholder="Procure um nome nesta fila" aria-label="Procurar um nome na fila" autocomplete="off">
       </div>
       <label class="ff-tgl" id="filaFFBox"><input type="checkbox" id="filaFF"><span><b>Considerar quem pretende ir para o final da fila</b> <span class="note" id="filaFFConta"></span> <a href="#vagas" class="fd-ajuda" data-faq="faqFinalFila">Entenda</a></span></label>
       <label class="ff-tgl" id="filaPDBox"><input type="checkbox" id="filaPD"><span><b>Considerar quem pretende desistir</b> <span class="note" id="filaPDConta"></span> <a href="#vagas" class="fd-ajuda" data-faq="faqDesist">Entenda</a></span></label>
@@ -1794,7 +1891,7 @@ footer .membros h3{text-transform:none;letter-spacing:0;font-size:13px;font-weig
         <div id="protRes"></div>
       </div>
       <p class="note privacidade">Dúvida que não é sobre convocação ou grupo? Use o <a href="#contato" class="ir-contato">Fale com a comissão</a>.</p>
-      <p class="note privacidade">Privacidade: o formulário não pede e-mail nem documentos. Ele usa o número de inscrição para localizar seus dados (os mesmos do painel). O WhatsApp só é pedido para entrar no grupo e é apagado automaticamente após a análise, ou em no máximo 24 horas. Se você não quiser seu nome completo no painel, peça à comissão. <a href="privacidade.html">Saiba mais sobre privacidade</a>.</p>
+      <p class="note privacidade">Privacidade: o formulário não pede e-mail nem documentos. Ele usa o número de inscrição para localizar seus dados (os mesmos do painel). O WhatsApp só é pedido para entrar no grupo e é apagado automaticamente após a análise, ou em no máximo 24 horas. Se você não quiser seu nome completo no painel, peça à comissão. <a href="privacidade.html?de=form" target="_blank" rel="noopener">Saiba mais sobre privacidade</a>.</p>
     </div>
   </section>
 
@@ -1808,7 +1905,7 @@ footer .membros h3{text-transform:none;letter-spacing:0;font-size:13px;font-weig
         <div id="contatoCorpo"></div>
       </div>
       <p class="note privacidade">Para informar convocação, posse ou desistência, ou para entrar no grupo de WhatsApp, use o botão <b>Solicitações dos aprovados</b>, no topo da página: assim o pedido já chega no lugar certo.<br>
-        Privacidade: seu nome, e-mail e mensagem ficam visíveis apenas para os membros da comissão, que os usam só para responder a você. <a href="privacidade.html">Saiba mais sobre privacidade</a>.</p>
+        Privacidade: seu nome, e-mail e mensagem ficam visíveis apenas para os membros da comissão, que os usam só para responder a você. <a href="privacidade.html?de=form" target="_blank" rel="noopener">Saiba mais sobre privacidade</a>.</p>
     </div>
   </section>
 
@@ -1834,10 +1931,11 @@ footer .membros h3{text-transform:none;letter-spacing:0;font-size:13px;font-weig
   </aside>
 
   <footer>
-    <div class="autor"><span class="ic" data-i="users"></span><div><b>Elaborado pela Comissão do Concurso <em class="autor-nome">· Felipe Almeida (Arquiteto · AP)</em></b><span>Painel de acompanhamento dos aprovados e das convocações do concurso CAIXA 2026.</span></div></div>
-    <div class="rodape-acoes"><a class="rbtn principal ir-contato" href="#contato"><span data-i="mail"></span>Fale com a comissão</a><a class="rbtn" href="comissao.html"><span data-i="cadeado"></span>Acesso da comissão</a></div>
-    <div id="foot"></div>
-    <p class="aviso-legal"><b>Iniciativa independente, sem caráter oficial.</b> Este painel é organizado voluntariamente pela Comissão de Aprovados e não tem vínculo com a CAIXA nem com a banca do concurso. Os dados vêm de fontes públicas (o Edital nº 01/2025/NS, a homologação do resultado no Diário Oficial da União e os relatórios de convocação da CAIXA) e de informações dos próprios aprovados, reunidas no grupo de WhatsApp e conferidas pela comissão. Podem conter erros ou atrasos, e as simulações e os materiais de apoio são interpretações da comissão. Nada aqui substitui as publicações oficiais nem gera direito a convocação, e a comissão não se responsabiliza por decisões tomadas com base no painel. Confira sempre os documentos oficiais da CAIXA. Veja como o painel usa os dados pessoais em <a href="privacidade.html">Privacidade</a>.<br><b>Cargos abrangidos:</b> Arquiteto, Engenheiro (Civil, Eletricista, Mecânico e de Segurança do Trabalho) e Médico do Trabalho, todos do Edital nº 01/2025/NS.</p>
+    <div class="rod-linha">
+      <p class="rod-id"><b>Elaborado pela Comissão do Concurso</b> <em class="rod-nome">· Felipe Almeida <span class="rod-cargo">(Arquiteto · AP)</span>, criador e mantenedor do painel</em><span class="rod-desc">Painel de acompanhamento dos aprovados e das convocações do concurso CAIXA 2026.</span></p>
+      <nav class="rodape-acoes" aria-label="Links do rodapé"><a class="rbtn principal ir-contato" href="#contato"><span data-i="mail"></span>Fale com a comissão</a><a class="rlink" href="privacidade.html">Privacidade</a><a class="rlink" href="comissao.html">Acesso da comissão</a></nav>
+    </div>
+    <div class="rod-sobre" id="sobrePainel">
     <section class="membros" aria-labelledby="membrosTit">
       <h3 id="membrosTit">Membros da Comissão de Aprovados</h3>
       <ul>
@@ -1863,6 +1961,12 @@ footer .membros h3{text-transform:none;letter-spacing:0;font-size:13px;font-weig
         <li><b>Davi Matheus</b><span>Arquiteto · AP</span></li>
       </ul>
     </section>
+    <div class="rod-legal">
+    <p class="aviso-legal"><b>Iniciativa independente, sem caráter oficial.</b> Este painel é organizado voluntariamente pela Comissão de Aprovados e não tem vínculo com a CAIXA nem com a banca do concurso. Os dados vêm de fontes públicas (o Edital nº 01/2025/NS, a homologação do resultado no Diário Oficial da União e os relatórios de convocação da CAIXA) e de informações dos próprios aprovados, reunidas no grupo de WhatsApp e conferidas pela comissão. Podem conter erros ou atrasos, e as simulações e os materiais de apoio são interpretações da comissão. Nada aqui substitui as publicações oficiais nem gera direito a convocação, e a comissão não se responsabiliza por decisões tomadas com base no painel. Confira sempre os documentos oficiais da CAIXA. Veja como o painel usa os dados pessoais em <a href="privacidade.html">Privacidade</a>.</p>
+      <p class="aviso-legal"><b>Cargos abrangidos:</b> Arquiteto, Engenheiro (Civil, Eletricista, Mecânico e de Segurança do Trabalho) e Médico do Trabalho, todos do Edital nº 01/2025/NS.</p>
+      <div id="foot"></div>
+    </div>
+    </div>
   </footer>
 </main>
 <div id="tip"></div>
@@ -1902,6 +2006,7 @@ const VAGAS=Object.entries(ANEXO).flatMap(([cargo,s])=>s.split(' ').map(t=>({car
 const cotaOk=d=>!S.lista||(S.lista==='COTAS'?d.lista!=='AC':d.listas.includes(S.lista));
 const cap=s=>s.toLowerCase().replace(/(^|[\s-])\S/g,m=>m.toUpperCase());
 const nf=v=>v==null||isNaN(v)?'–':v.toLocaleString('pt-BR');
+const pl=(n,um,varios)=>Math.abs(n)===1?um:varios; // singular ou plural: pl(n,'pessoa','pessoas')
 const nota=v=>v==null||isNaN(v)?'–':v.toLocaleString('pt-BR',{minimumFractionDigits:1,maximumFractionDigits:2});
 const pct=v=>v==null||isNaN(v)?'–':(v*100).toLocaleString('pt-BR',{maximumFractionDigits:0})+'%';
 const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
@@ -2244,7 +2349,7 @@ function tabela(el,rows,cols,sortKey,pageKey){
   box.html(`<label class="msort">Ordenar por <select>${cols.map(c=>[1,-1].map(d=>`<option value="${c.k}|${d}"${st.k===c.k&&st.d===d?' selected':''}>${c.t} ${d>0?'(crescente)':'(decrescente)'}</option>`).join('')).join('')}</select></label>
     <div class="tw"><table><thead><tr>${cols.map(c=>`<th data-k="${c.k}" class="${c.num?'num':''}">${c.t}${st.k===c.k?(st.d>0?' ▲':' ▼'):''}</th>`).join('')}</tr></thead>
     <tbody>${sorted.slice(pg*PS,pg*PS+PS).map(r=>`<tr>${cols.map(c=>`<td class="${c.num?'num':''}" data-l="${c.t}">${c.f?c.f(r):esc(r[c.k]??'–')}</td>`).join('')}</tr>`).join('')||`<tr><td colspan="${cols.length}" style="color:var(--muted)">Ninguém nesse filtro.</td></tr>`}</tbody></table></div>
-    <div class="pager"><span>${nf(sorted.length)} pessoa(s) · página ${pg+1} de ${pages}</span><button data-p="-1" ${pg===0?'disabled':''}>Anterior</button><button data-p="1" ${pg>=pages-1?'disabled':''}>Próxima</button></div>`);
+    <div class="pager"><span>${nf(sorted.length)} ${pl(sorted.length,'pessoa','pessoas')} · página ${pg+1} de ${pages}</span><button data-p="-1" ${pg===0?'disabled':''}>Anterior</button><button data-p="1" ${pg>=pages-1?'disabled':''}>Próxima</button></div>`);
   box.selectAll('th').on('click',function(){const k=this.dataset.k;S[sortKey]=st.k===k?{k,d:-st.d}:{k,d:k==='nota'?-1:1};render()});
   box.select('.msort select').on('change',function(){const [k,d]=this.value.split('|');S[sortKey]={k,d:+d};S[pageKey]=0;render()});
   box.selectAll('.pager button').on('click',function(){S[pageKey]+=+this.dataset.p;render()});
@@ -2433,7 +2538,7 @@ function renderConv(){
   drawMap('map2','map2leg',new Map([...porUF].map(([k,v])=>[k,S.m2==='pct'?(v.pct==null?null:v.pct+1e-9):v[S.m2]])),fmtM,tipUF,pinMaior(conv,'Maior nota convocada'));
   podio('#top2',conv);
   const nomeM={conv:'convocados',pct:'% das vagas imediatas convocadas',aguard:'vagas imediatas aguardando'}[S.m2];
-  const partsC=v=>[{v:v.conv,c:css('--s3')},{v:v.aguard,c:css('--s1')},{v:v.cr,c:css('--neutral')}];
+  const partsC=v=>[{v:v.conv,c:css('--s3')},{v:v.aguard,c:css('--s1')},{v:v.cr,c:css('--s2')}];
   rankEstados('#rk2','#rk2t',`Estados por ${nomeM}`,new Map([...porUF].map(([k,v])=>[k,{...v,val:S.m2==='pct'?v.pct:v[S.m2]}])),
     v=>S.m2==='pct'?`${pct(v.pct)} <small>· ${v.viConv}/${v.vi}</small>`:`${v.val} <small>de ${v.n}</small>`,
     partsC,uf=>tipUF(uf));
@@ -2446,7 +2551,7 @@ function renderConv(){
   hbars('#macro2',MACROS.map(mc=>{const g=grp(RNoUF.filter(d=>d.macro===mc));return{label:cap(mc),parts:partsC(g),value:`${g.conv} <small>· ${pct(g.vi?g.viConv/g.vi:NaN)} das VI</small>`,sel:S.macro===mc,tip:tipG(cap(mc),g),onClick:()=>{S.macro=S.macro===mc?'':mc;S.uf='';sync();render()}}}));
   const RC=semCota(false).filter(d=>d.conv!==null);
   hbars('#cota2',COTAS.map(c=>{const g=grp(RC.filter(d=>d.lista===c.k));return{label:c.sig,parts:partsC(g),value:`${g.conv} <small>· ${pct(g.vi?g.viConv/g.vi:NaN)} das VI</small>`,sel:S.lista===c.k,tip:tipG(`${c.nome} (${c.sig})`,g),onClick:()=>{S.lista=S.lista===c.k?'':c.k;S.p1=S.p2=0;render()}}}));
-  strip('#strip2',R,d=>d.conv?css('--s3'):d.sit==='VI'?css('--s1'):css('--neutral'),d=>d.conv?'top':'');
+  strip('#strip2',R,d=>d.conv?css('--s3'):d.sit==='VI'?css('--s1'):css('--s2'),d=>d.conv?'top':'');
   // Desistentes ficam numa lista própria (o botão só aparece quando há algum com os filtros atuais)
   const des=d=>desistiu(d)||pretendeDesistir(d),desist=R.filter(des);
   document.getElementById('t2des').hidden=!desist.length;if(!desist.length&&S.t2==='des')S.t2='sim';
@@ -2473,7 +2578,7 @@ function iniciarInicio(){
     const conv=DATA.filter(d=>d.conv).length;
     res.innerHTML=`<div class="in-como">
       <div class="in-kpis"><div><b>${nf(DATA.length)}</b><span>aprovados</span></div><div><b>${nf(conv)}</b><span>convocações registradas</span></div><div><b>${new Set(DATA.map(d=>d.cargo)).size}</b><span>cargos</span></div><div><b>${new Set(DATA.map(d=>d.uf)).size}</b><span>estados</span></div></div>
-      <ol class="in-passos"><li><b>Procure o seu nome</b> ao lado, do jeito que está na homologação.</li><li><b>Veja a chamada prevista</b> no seu cargo e polo, pela ordem de alternância das listas do edital.</li><li><b>Compare com as chamadas já registradas</b> pela comissão para saber quantas faltam.</li></ol>
+      <ol class="in-passos"><li><b>Procure o seu nome</b> no campo de busca, do jeito que está na homologação.</li><li><b>Veja a chamada prevista</b> no seu cargo e polo, pela ordem de alternância das listas do edital.</li><li><b>Compare com as chamadas já registradas</b> pela comissão para saber quantas faltam.</li></ol>
     </div>`}
   vazio();
   let t;q.addEventListener('input',()=>{clearTimeout(t);t=setTimeout(buscar,180)});
@@ -2482,7 +2587,7 @@ function iniciarInicio(){
     if(v.length<3){vazio();return}
     try{uso('busca_fila','inicio',true)}catch(_){}
     const ms=DATA.filter(d=>casaBusca(v,d.ini));
-    if(!ms.length){res.innerHTML=`<p class="in-vazio">Nenhum aprovado com esse nome. Confira a grafia ou tente só o sobrenome.</p>`;return}
+    if(!ms.length){res.innerHTML=`<p class="in-vazio">Nenhum aprovado com esse nome. Confira a grafia ou tente só o sobrenome. Se o seu nome está na homologação e não aparece aqui, <a href="./?assunto=correcao#contato">fale com a comissão</a>.</p>`;return}
     if(ms.length===1)return mostrar(ms[0]);
     res.innerHTML=`<p class="in-vazio">${ms.length} pessoas com esse nome. Escolha a sua:</p><ul class="in-opcoes">${ms.slice(0,8).map((p,i)=>
       `<li><button type="button" data-i="${i}"><b>${esc(p.ini)}</b><span>${esc(curto(p.cargo))} · ${esc(nomeUF(p.uf)||p.uf)} · ${esc(modSig(p.lista))} ${p.rankUF}º</span></button></li>`).join('')}</ul>`;
@@ -2494,27 +2599,31 @@ function iniciarInicio(){
     return {x,feitas:rs.filter(jaChamado).length,total:filaAtual.length};
   }
   function verFila(p){
-    S.tab='vagas';history.pushState({aba:'vagas'},'',location.pathname+location.search+'#vagas');render();
+    S.tab='vagas';FS.modo='real';FS.cargo=p.cargo;FS.uf=p.uf;history.pushState({aba:'vagas'},'',location.pathname+location.search+hashFila());render();
+    document.getElementById('filaVoltaIni').hidden=false;
     setTimeout(()=>{FS.cargo=p.cargo;document.getElementById('filaCargo').value=p.cargo;FS.uf=p.uf;ufsFila();desenharFila(true);
       const f=document.getElementById('filaBusca');f.value=p.ini;buscarNaFila();
-      document.getElementById('filaPosicao').scrollIntoView({behavior:comMovimento()?'smooth':'auto',block:'center'})},60);
+      // salto direto (sem rolar a página inteira devagar), já com a aba Fila marcada
+      document.getElementById('filaPosicao').scrollIntoView({behavior:'auto',block:'center'})},60);
   }
   function mostrar(p){
     const c=calcular(p);
     let tipo,num,rot,frase;
-    if(desistiu(p)){tipo='saiu';num='—';rot='Saiu do processo';frase='A vaga segue para a próxima pessoa da mesma lista.'}
+    if(desistiu(p)){tipo='saiu';num='—';rot='Saiu do processo';frase=`${eliminado(p)?'Consta como eliminado(a) no relatório da CAIXA (o motivo não é informado).':'Consta que desistiu da vaga.'} A vaga segue para a próxima pessoa da mesma lista. Acha que é engano? <a href="./?assunto=correcao#contato">Fale com a comissão</a>.`}
     else if(p.conv){tipo='conv';num='✓';rot=p.presumida?'Convocação presumida':'Convocado(a)'+(p.dataConv?` em ${dt(p.dataConv)}`:'');frase='Parabéns! Veja a aba Documentos para a próxima etapa.'}
     else if(c.x){tipo='prev';num=`${c.x.k}ª`;rot=`chamada prevista, pela lista ${modSig(c.x.lista)}`;
       const falta=Math.max(0,c.x.k-c.feitas);
-      frase=falta>0?`Faltam cerca de <b>${falta}</b> chamada${falta>1?'s':''} até a sua. A comissão registrou <b>${c.feitas}</b> até agora neste cargo e polo.`:'As chamadas registradas já passaram desta posição: se você foi convocado(a), avise a comissão.'}
+      frase=falta>0?`${falta===1?'A próxima chamada deste cargo e polo é a sua.':`Faltam cerca de <b>${falta}</b> chamadas até a sua.`} A comissão registrou <b>${c.feitas}</b> ${pl(c.feitas,'convocação','convocações')} até agora neste cargo e polo.`:'As chamadas registradas já passaram desta posição: se você foi convocado(a), avise a comissão.'}
     else{tipo='fora';num='—';rot='depois das chamadas previstas';frase=`São ${c.total} chamadas previstas neste cargo e polo. A sua depende de desistências ou de novas vagas.`}
-    const barra=tipo==='prev'?`<div class="in-barra" role="img" aria-label="${c.feitas} de ${c.x.k} chamadas já registradas"><span style="width:${Math.min(100,c.feitas/c.x.k*100)}%"></span><i style="left:100%"></i></div><div class="in-escala"><span>0</span><span>${c.feitas} registradas</span><span>sua: ${c.x.k}ª</span></div>`:'';
+    const barra=tipo==='prev'?`<div class="in-barra" role="img" aria-label="${c.feitas} de ${c.x.k} chamadas já registradas"><span style="width:${Math.min(100,c.feitas/c.x.k*100)}%"></span><i style="left:100%"></i></div><div class="in-escala"><span>0</span><span>${c.feitas} ${pl(c.feitas,'registrada','registradas')}</span><span>sua: ${c.x.k}ª</span></div>`:'';
     res.innerHTML=`<article class="in-cartao ${tipo}">
       <p class="in-quem"><b>${esc(p.ini)}</b><span>${esc(curto(p.cargo))} · polo ${esc(nomeUF(p.uf)||p.uf)} · ${esc(modSig(p.lista))} · ${p.sit==='VI'?'vaga imediata':'cadastro reserva'} · ${p.rankUF}º no polo</span></p>
       <div class="in-num"><strong>${num}</strong><span>${esc(rot)}</span></div>
       ${barra}
       <p class="in-frase">${frase}</p>
-      <p class="in-aviso">Simulação da comissão pelo edital (item 2.13). Não é a lista oficial da CAIXA.</p>
+      <p class="in-aviso">${tipo==='prev'||tipo==='fora'?'Simulação da comissão pelo edital (item 2.13). Não é a lista oficial da CAIXA.'
+        :tipo==='conv'&&p.presumida?esc(PRESUMIDA_TXT)
+        :`Fonte: ${(l=>l?`${l.ord}ª leva de convocações (${dt(l.data)}), `:'')(p.dataConv&&levas().find(l=>l.data===p.dataConv))}registro da comissão a partir dos relatórios da CAIXA e das informações dos próprios aprovados.`}</p>
       <button type="button" class="in-ver">Ver a fila completa do polo</button>
     </article>`;
     res.querySelector('.in-ver').onclick=()=>verFila(p);
@@ -2545,7 +2654,7 @@ function texto(s){
   const c=s.m;
   if(s.mo==='inicio')return s.k===1?'1ª chamada: o edital manda começar pela PcD (item 2.13.1).':s.k===2?'2ª chamada: em seguida, um da ampla concorrência (item 2.13.1).':'3ª chamada: depois, um de cota racial, PN (item 2.13.1).';
   if(c==='AC')return s.k+'ª chamada: nenhuma boia passou da marca de 0,5, então a vez é da ampla concorrência (item 2.13.2).';
-  return s.k+'ª chamada: '+SIG[c]+' juntou '+s.k+' × '+nf(PCT[c]*100)+'% = '+nf(s.k*PCT[c])+' de vaga e já tinha '+nf(s.k*PCT[c]-s.a[c])+' chamada(s). Passou da marca (sobra '+nf(s.a[c])+'), é a vez dela (item 2.13.2).';
+  return s.k+'ª chamada: '+SIG[c]+' juntou '+s.k+' × '+nf(PCT[c]*100)+'% = '+nf(s.k*PCT[c])+' de vaga e já tinha '+nf(s.k*PCT[c]-s.a[c])+(Math.abs(s.k*PCT[c]-s.a[c])===1?' chamada':' chamadas')+'. Passou da marca (sobra '+nf(s.a[c])+'), é a vez dela (item 2.13.2).';
 }
 function mostrar(kk,anima){
   passo=kk;const s=SEQ[kk-1];alvos(kk,'antes');queda=anima&&!calmo()?1:0;
@@ -2604,7 +2713,7 @@ function render(){
   document.body.classList.toggle('aba-vagas',S.tab==='vagas'); // a chave "Visão detalhada" também vale na aba Vagas e regras
   if(abaVista!==S.tab){abaVista=S.tab;entrarAba(document.getElementById('tab-'+S.tab));moverSublinhado()}
   if(S.tab==='inicio'){hideTip();iniciarInicio();return}
-  if(S.tab==='vagas'){hideTip();iniciarVagas();return}
+  if(S.tab==='vagas'){hideTip();iniciarVagas();gravarHashFila();return}
   if(S.tab==='docs'){hideTip();iniciarDocs();return}
   if(S.tab==='unidades'){hideTip();iniciarUnidades();return}
   // o pedido de entrada no grupo também fica dentro de "Solicitações dos aprovados"
@@ -2625,7 +2734,19 @@ function render(){
 }
 // Abas com endereço próprio: o botão Voltar do navegador volta para a aba anterior
 const ABA_HASH={inicio:'',panorama:'#panorama',conv:'#convocacoes',vagas:'#vagas',unidades:'#unidades',docs:'#documentos'};
-const abaDoHash=h=>Object.keys(ABA_HASH).find(k=>ABA_HASH[k]&&ABA_HASH[k]===h)||null;
+const abaDoHash=h=>{h=(h||'').split('/')[0];return Object.keys(ABA_HASH).find(k=>ABA_HASH[k]&&ABA_HASH[k]===h)||null};
+// Link da fila: #vagas/engenheiro-civil/SP (só cargo e estado; nunca o nome da pessoa)
+const slugCargo=c=>c.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+function lerHashFila(){
+  const [aba,cs,uf]=location.hash.split('/');if(aba!=='#vagas'||!cs)return false;
+  const c=[...new Set(VAGAS.map(v=>v.cargo))].find(x=>slugCargo(x)===decodeURIComponent(cs));if(!c)return false;
+  const u=(uf||'').toUpperCase(),ok=VAGAS.some(v=>v.cargo===c&&v.uf===u);
+  if(c===FS.cargo&&(!ok||u===FS.uf))return false;
+  FS.modo='real';FS.cargo=c;FS.uf=ok?u:'';return true;
+}
+function hashFila(){return '#vagas/'+slugCargo(FS.cargo)+'/'+FS.uf}
+function gravarHashFila(){if(S.tab!=='vagas'||FS.modo!=='real'||!location.hash.startsWith('#vagas'))return;
+  if(location.hash!==hashFila())history.replaceState(history.state,'',location.pathname+location.search+hashFila())}
 d3.selectAll('.tabs button').on('click',function(){
   if(S.tab===this.dataset.tab)return;
   S.tab=this.dataset.tab;
@@ -2639,6 +2760,7 @@ document.querySelectorAll('.ir-inicio').forEach(a=>a.onclick=e=>{e.preventDefaul
 addEventListener('popstate',()=>{
   const h=location.hash,aba=abaDoHash(h)||(!h?'inicio':null);
   if(aba&&aba!==S.tab){S.tab=aba;render()}
+  if(aba==='vagas'&&vagasPronta&&lerHashFila()){document.getElementById('filaCargo').value=FS.cargo;ufsFila();desenharFila(true)}
 });
 // Botões do topo: abrem o formulário já no caminho certo.
 // Links diretos: .../Dashboard-geral/#informar  e  .../Dashboard-geral/#grupo
@@ -2662,7 +2784,7 @@ function abrirContato(){
   render();desenharContato();window.scrollTo({top:0});
 }
 // Busca nas listas: refaz o painel um instante depois de parar de digitar
-['q1','q2'].forEach(id=>{const el=document.getElementById(id);let t;el.addEventListener('input',()=>{uso('busca_lista',id,true);S[id]=el.value;S[id==='q1'?'p1':'p2']=0;clearTimeout(t);t=setTimeout(()=>{render();const n=TABS['#tbl'+id.slice(1)]?.rows.length;if(n!=null)anunciar(el.value.trim()?`${nf(n)} pessoa(s) encontrada(s)`:'')},150)})});
+['q1','q2'].forEach(id=>{const el=document.getElementById(id);let t;el.addEventListener('input',()=>{uso('busca_lista',id,true);S[id]=el.value;S[id==='q1'?'p1':'p2']=0;clearTimeout(t);t=setTimeout(()=>{render();const n=TABS['#tbl'+id.slice(1)]?.rows.length;if(n!=null)anunciar(el.value.trim()?`${nf(n)} ${pl(n,'pessoa encontrada','pessoas encontradas')}`:'')},150)})});
 document.querySelectorAll('.ir-contato').forEach(a=>a.onclick=e=>{e.preventDefault();abrirContato()});
 // Menu "Solicitações" (celular)
 const menuBtn=document.getElementById('menuBtn'),menuLista=document.getElementById('menuLista');
@@ -2763,7 +2885,7 @@ const USO_PEDIDO={
   'Correção de dados':()=>'o dado corrigido aparece no painel;'};
 const consentimento=(p,sel)=>`Confirmo que as informações são verdadeiras e autorizo a comissão a usá-las no painel, depois de conferir comigo pelo WhatsApp:
   <ul class="uso">${sel.map(t=>`<li>${USO_PEDIDO[t]?.(p)||''}</li>`).join('')}<li>a observação, se houver, fica só com a comissão.</li></ul>
-  Posso pedir para corrigir ou retirar essas informações quando quiser. <a href="privacidade.html" target="_blank" rel="noopener">Privacidade</a>`;
+  Posso pedir para corrigir ou retirar essas informações quando quiser. <a href="privacidade.html?de=form" target="_blank" rel="noopener">Privacidade</a>`;
 const ROTULO_DATA={Convocação:'Data da convocação','Horário da convocação':'Data da convocação',Posse:'Data da posse',Desistência:'Data da desistência (opcional)'};
 const F={passo:1,insc:'',pessoa:null,tipo:null,tit:'',sel:[],campos:{},enviados:[],data:'',hora:'',obs:'',tel:'',nomeZap:'',ok:false,protocolo:'',erro:'',carregando:false,intencao:'convocacao'};
 const ehGrupo=()=>F.tipo==='Entrada no grupo';
@@ -2815,7 +2937,7 @@ function desenharForm(){
     }else if(tudoPendente){
       aviso=`<div class="aviso-form">Já existe um pedido ${F.intencao==='grupo'?'de entrada no grupo ':''}desta inscrição <b>em análise</b>. Aguarde a comissão, ou acompanhe pelo protocolo no quadro abaixo.</div>`;botao='';
     }else if(F.intencao!=='grupo'&&p.pendente){
-      aviso=`<div class="aviso-form">Você já tem pedido(s) <b>em análise</b>. Pode enviar outros normalmente. Se escolher um pedido igual a um que já está em análise, avisamos ao enviar.</div>`;
+      aviso=`<div class="aviso-form">Você já tem pedido <b>em análise</b>. Pode enviar outros normalmente. Se escolher um pedido igual a um que já está em análise, avisamos ao enviar.</div>`;
     }else if(jaNoGrupo){
       // Destaque: a pessoa já está marcada como membro e não precisa continuar
       aviso=`<div class="aviso-ok" role="status">${ico('check')}<div><b>Você já está no grupo de WhatsApp dos aprovados.</b>
@@ -2913,7 +3035,7 @@ function desenharForm(){
       ${F.tipo?`<div class="campo"><label for="obs">${F.tipo==='Correção de dados'?'O que está errado?':'Observação (opcional)'}</label>
         <textarea id="obs" maxlength="1000" placeholder="${F.tipo==='Correção de dados'?'Ex.: minha nota correta é 72,50':'Algo que a comissão deva saber'}">${esc(F.obs)}</textarea></div>
       <label class="check"><input type="checkbox" id="conf" ${F.ok?'checked':''}><span>${ehGrupo()
-        ?'Autorizo a comissão a usar meu número e o nome do meu WhatsApp só para confirmar que sou aprovado(a) e me adicionar ao grupo. Sei que nada disso aparece no painel e que é apagado depois da análise, ou em no máximo 24 horas. <a href="privacidade.html" target="_blank" rel="noopener">Privacidade</a>'
+        ?'Autorizo a comissão a usar meu número e o nome do meu WhatsApp só para confirmar que sou aprovado(a) e me adicionar ao grupo. Sei que nada disso aparece no painel e que é apagado depois da análise, ou em no máximo 24 horas. <a href="privacidade.html?de=form" target="_blank" rel="noopener">Privacidade</a>'
         :consentimento(p,[F.tipo])}</span></label>`:''}
       ${erroHTML()}
       <div class="btns"><button class="btn sec" type="button" id="volta">Voltar</button>
@@ -3057,7 +3179,7 @@ function conferirFila(){
     const f=montarFila(vi,listas).filter(x=>!(x.pessoa&&x.pessoa.presumida)),pref=f.slice(0,conv.length);
     if(pref.every(x=>x.pessoa&&x.pessoa.conv)){ok++;continue}
     const x=pref.find(x=>!(x.pessoa&&x.pessoa.conv));
-    difs.push(`${curto(v.cargo)} · ${v.uf}: a ${x.k}ª chamada simulada é ${x.pessoa?`de ${sigla(x.lista)} (${x.pessoa.rankUF}º no estado)`:'uma vaga sem candidato'}, que não consta como convocado; foram registrados ${conv.length} convocado(s) ali.`);
+    difs.push(`${curto(v.cargo)} · ${v.uf}: a ${x.k}ª chamada simulada é ${x.pessoa?`de ${sigla(x.lista)} (${x.pessoa.rankUF}º no estado)`:'uma vaga sem candidato'}, que não consta como convocado; ${conv.length===1?'foi registrado 1 convocado':`foram registrados ${conv.length} convocados`} ali.`);
   }
   // Exemplos reais que mostram cada situação da regra
   const EXEMPLOS=[
@@ -3109,6 +3231,11 @@ function iniciarVagas(){
   document.querySelectorAll('.ir-detalhes').forEach(a=>a.onclick=e=>{e.preventDefault();aplicarDetalhe(true);const d=document.getElementById('filaComoFeita');d.open=true;setTimeout(()=>d.scrollIntoView({behavior:'smooth',block:'start'}),50)});
   document.getElementById('fdAjuda').onclick=e=>{e.preventDefault();const d=document.getElementById('faqDuplo');d.open=true;d.scrollIntoView({behavior:'smooth',block:'center'})};
   document.getElementById('filaAnimar').onclick=animarFila;
+  document.getElementById('filaLink').onclick=async()=>{const url=location.origin+location.pathname+hashFila(),ok=document.getElementById('filaLinkOk');
+    let copiou=false;try{await navigator.clipboard.writeText(url);copiou=true}catch(_){}
+    ok.innerHTML=copiou?`Link copiado: ${esc(curto(FS.cargo))} · ${esc(FS.uf)}`:`Copie o link: <span class="fila-url">${esc(url)}</span>`;
+    try{uso('fila','copiar-link',true)}catch(_){}
+    clearTimeout(ok._t);if(copiou)ok._t=setTimeout(()=>ok.textContent='',4000)};
   document.getElementById('filaPasso').onclick=()=>{pararFila();mostrarAte(FS.passo+1)};
   document.getElementById('filaVolta').onclick=()=>{pararFila();mostrarAte(FS.passo-1)};
   // Pistas: clicar numa posição da fila (ou numa ficha) mostra quem é e por que está ali
@@ -3127,7 +3254,7 @@ function iniciarVagas(){
 }
 function ufsFila(){
   const sel=document.getElementById('filaUF');sel.innerHTML='';
-  VAGAS.filter(v=>v.cargo===FS.cargo).sort((a,b)=>a.uf.localeCompare(b.uf)).forEach(v=>sel.add(new Option(`${v.uf} · ${v.vi.reduce((s,x)=>s+x,0)} vaga(s) imediata(s)`,v.uf)));
+  VAGAS.filter(v=>v.cargo===FS.cargo).sort((a,b)=>a.uf.localeCompare(b.uf)).forEach(v=>sel.add(new Option(`${v.uf} · ${v.vi.reduce((s,x)=>s+x,0)} ${pl(v.vi.reduce((s,x)=>s+x,0),'vaga imediata','vagas imediatas')}`,v.uf)));
   if(!FS.uf||![...sel.options].some(o=>o.value===FS.uf))FS.uf=sel.options[0].value;sel.value=FS.uf;
 }
 function dadosFila(){
@@ -3188,19 +3315,19 @@ function desenharDuplos(vi){
   const linhas=[...new Set([...duplosAC,...muda])].sort((p,q)=>Math.min(A.get(p)?.k??999,B.get(p)?.k??999)-Math.min(A.get(q)?.k??999,B.get(q)?.k??999));
   if(!linhas.length){el.innerHTML='';return}
   const MAX=12,vis=linhas.slice(0,MAX);
-  el.innerHTML=`<details class="duplos" ${duplosAC.length?'open':''}><summary>Quem está classificado em duas listas e o que muda entre os cenários <span class="note">(${linhas.length} pessoa(s))</span></summary>
+  el.innerHTML=`<details class="duplos" ${duplosAC.length?'open':''}><summary>Quem está classificado em duas listas e o que muda entre os cenários <span class="note">(${linhas.length} ${pl(linhas.length,'pessoa','pessoas')})</span></summary>
     <p class="note">A homologação colocou cada pessoa num só grupo (por exemplo, <b>AC – cadastro reserva</b>), mas ela continua classificada nas outras listas em que concorreu. Nas convocações conhecidas das vagas imediatas da AC, a CAIXA seguiu o grupo da homologação (o padrão do painel). Para quem está no cadastro reserva da AC, ainda não houve caso, então vale olhar as duas colunas.</p>
     <div class="tw"><table class="tab-duplos"><thead><tr><th>Pessoa</th><th>Grupo na homologação</th><th>Como a homologação agrupa</th><th>Pelas duas listas</th></tr></thead><tbody>
     ${vis.map(p=>{const a=A.get(p),b=B.get(p),ol=outrasListas(p);return `<tr><td data-l="Pessoa"><b>${esc(p.ini)}</b></td>
       <td data-l="Grupo"><span class="mod ${modCls(p.lista)}">${modSig(p.lista)}</span> ${p.sit==='VI'?'vaga imediata':'cadastro reserva'}${ol.length?` <span class="tag-dupla">também ${ol.join(' · ')}</span>`:''}</td>
       <td data-l="Como a homologação agrupa">${textoChamada(a)}</td><td data-l="Pelas duas listas">${textoChamada(b)}${a&&b&&b.k<a.k?' <span class="fd-seta">▲ antes</span>':a&&b&&b.k>a.k?' <span class="fd-seta baixo">▼ depois</span>':''}</td></tr>`}).join('')}
-    </tbody></table></div>${linhas.length>MAX?`<p class="note">E mais ${linhas.length-MAX} pessoa(s) mais adiante na fila.</p>`:''}</details>`;
+    </tbody></table></div>${linhas.length>MAX?`<p class="note">E mais ${linhas.length-MAX} ${pl(linhas.length-MAX,'pessoa','pessoas')} adiante na fila.</p>`:''}</details>`;
 }
 // "Procure seu nome nesta fila"
 // "Procure seu nome": cartão com a chamada prevista da pessoa (e o outro cenário, se ela estiver em duas listas)
 function buscarNaFila(){
   const q=document.getElementById('filaBusca').value,el=document.getElementById('filaPosicao');
-  document.querySelectorAll('#fila li.achado').forEach(li=>li.classList.remove('achado'));
+  document.querySelectorAll('#fila li.achado,#filaProximas li.achado').forEach(li=>li.classList.remove('achado'));
   if(FS.modo!=='real'){el.innerHTML='';return}
   const {rs,A,B,C}=chamadasDosCenarios(dadosAtuais.vi);
   // chamada de quem pretende desistir, sem tirá-la da fila
@@ -3214,9 +3341,9 @@ function buscarNaFila(){
     if(p.conv||p.situacaoConv==='Desistente'||eliminado(p))return '';
     const frente=rs.filter(d=>ffPend(d)&&d.lista===p.lista&&d.rankUF<p.rankUF).length;if(!frente)return '';
     const igual=(c&&c.k)===(x&&x.k);
-    return `<p class="pos-ff">⤵ <b>${frente} pessoa(s) à sua frente</b> na sua lista ${frente>1?'pretendem':'pretende'} pedir o final da fila. ${FS.ff?(igual?'A chamada acima já considera isso, e sem esses pedidos ela seria a mesma.':`A chamada acima já considera isso; sem esses pedidos, você seria ${chamadaTxt(c)}.`):(igual?'Mesmo se pedirem, a sua chamada prevista não muda.':`Se pedirem, você seria ${chamadaTxt(c)}. Marque a opção acima para ver a fila assim.`)}</p>`};
+    return `<p class="pos-ff">⤵ <b>${frente} ${pl(frente,'pessoa','pessoas')} à sua frente</b> na sua lista ${frente>1?'pretendem':'pretende'} pedir o final da fila. ${FS.ff?(igual?'A chamada acima já considera isso, e sem esses pedidos ela seria a mesma.':`A chamada acima já considera isso; sem esses pedidos, você seria ${chamadaTxt(c)}.`):(igual?'Mesmo se pedirem, a sua chamada prevista não muda.':`Se pedirem, você seria ${chamadaTxt(c)}. Marque a opção acima para ver a fila assim.`)}</p>`};
   if(!q.trim()){
-    el.innerHTML=`<div class="pos-vazio"><span data-i="userCheck"></span><span>Digite seu nome acima para ver em qual chamada você seria convocado.<br><span class="note">Neste cargo e estado, a comissão registrou <b>${feitas}</b> convocação(ões) até agora, de ${total} chamadas previstas (vagas imediatas e cadastro reserva).</span></span></div>`;
+    el.innerHTML=`<div class="pos-vazio"><span data-i="userCheck"></span><span>Digite seu nome acima para ver em qual chamada você seria convocado.<br><span class="note">Neste cargo e estado, a comissão registrou <b>${feitas}</b> ${pl(feitas,'convocação','convocações')} até agora, de ${total} chamadas previstas (vagas imediatas e cadastro reserva).</span></span></div>`;
     el.querySelectorAll('[data-i]').forEach(e=>e.innerHTML=ico(e.dataset.i));return}
   uso('busca_fila','',true);
   const achados=rs.filter(p=>casaBusca(q,p.ini)).slice(0,3);
@@ -3233,7 +3360,7 @@ function buscarNaFila(){
     else if(p.conv)corpo=`<p class="pos-res ok">✓ Já ${p.presumida?'consta como convocado(a) (presumido)':'foi convocado(a)'}${p.dataConv?` em ${new Date(p.dataConv+'T12:00:00').toLocaleDateString('pt-BR')}`:''}.</p>`;
     else if(x){const falta=x.k-feitas;
       corpo=`<p class="pos-res">Pela simulação, seria chamado(a) na <b class="pos-k">${x.k}ª chamada</b> <span class="note">(pela lista ${modSig(x.lista)})</span></p>
-        <p class="note">${falta>0?`A comissão registrou ${feitas} convocação(ões) neste cargo e estado: faltam cerca de <b>${falta}</b> chamada(s) até a sua.`:`As chamadas registradas já passaram desta posição: confira se a sua convocação foi informada à comissão.`}</p>`}
+        <p class="note">${falta>0?`A comissão registrou ${feitas} ${pl(feitas,'convocação','convocações')} neste cargo e estado: ${falta===1?'a próxima chamada é a sua.':`faltam cerca de <b>${falta}</b> chamadas até a sua.`}`:`As chamadas registradas já passaram desta posição: confira se a sua convocação foi informada à comissão.`}</p>`}
     else corpo=`<p class="pos-res">Fica depois das ${total} chamadas previstas (vagas imediatas e cadastro reserva).</p><p class="note">Só seria chamado(a) se houver desistências, eliminações ou novas vagas.</p>`;
     // Vagas imediatas da AC: nas convocações conhecidas, valeu o grupo da homologação. Cadastro reserva da AC: ainda sem caso,
     // então o cartão mostra as duas chamadas.
@@ -3250,7 +3377,7 @@ function buscarNaFila(){
   // Achou só uma pessoa e ela já foi convocada (confirmada): pequena comemoração
   if(achados.length===1&&achados[0].conv&&!achados[0].presumida&&q.trim().split(/\s+/).length>=2)comemorarConvocacao(achados[0].cargo+'|'+achados[0].uf+'|'+achados[0].ini);
   const atual=princ.get(achados[0]);
-  if(atual){const li=document.querySelector(`#fila li[data-k="${atual.k}"]`);if(li)li.classList.add('achado')}
+  if(atual)document.querySelectorAll(`#fila li[data-k="${atual.k}"],#filaProximas li[data-k="${atual.k}"]`).forEach(li=>li.classList.add('achado'));
 }
 // Números do estado e as próximas chamadas (o que a pessoa precisa ver sem abrir a fila completa)
 function desenharNumeros(vi,totVI){
@@ -3264,7 +3391,7 @@ function desenharNumeros(vi,totVI){
     ['Próxima chamada',prox[0]?`${prox[0].k}ª`:'–',prox[0]?`<span class="mod ${modCls(prox[0].lista||prox[0].slot)}">${modSig(prox[0].lista||prox[0].slot)}</span> ${prox[0].pessoa?esc(prox[0].pessoa.ini):'sem candidato'}`:'fila concluída']
   ].map(([l,v,s])=>`<div class="fn"><span class="fn-l">${l}</span><b class="fn-v">${v}</b><span class="fn-s">${s}</span></div>`).join('');
   const P=prox.slice(0,5);
-  elP.innerHTML=P.length?`<div class="proximas"><div class="px-tit">Próximas chamadas previstas</div><ol>${P.map(x=>`<li><span class="k">${x.k}ª</span><span class="mod ${modCls(x.lista||x.slot)}">${modSig(x.lista||x.slot)}</span><span class="quem">${x.pessoa?esc(x.pessoa.ini):'<span class="vazia">sem candidato</span>'}</span><span class="note">${x.pessoa&&!x.pessoa.ficticio?x.pessoa.rankUF+'º no estado · ':''}${x.vi?'vaga imediata':'cadastro reserva'}${(x.des||[]).length?` · sobe porque ${listaNomes(x.des)}, à frente na lista, ${x.des.length>1?'saíram':'saiu'} da fila`:''}</span>${pretendeDesistir(x.pessoa)?desPill(x.pessoa):''}${x.pessoa&&x.pessoa.finalFila?ffPill(x.pessoa):''}</li>`).join('')}</ol></div>`:'';
+  elP.innerHTML=P.length?`<div class="proximas"><div class="px-tit">Próximas chamadas previstas</div><ol>${P.map(x=>`<li data-k="${x.k}"><span class="k">${x.k}ª</span><span class="mod ${modCls(x.lista||x.slot)}">${modSig(x.lista||x.slot)}</span><span class="quem">${x.pessoa?esc(x.pessoa.ini):'<span class="vazia">sem candidato</span>'}</span><span class="note">${x.pessoa&&!x.pessoa.ficticio?x.pessoa.rankUF+'º no estado · ':''}${x.vi?'vaga imediata':'cadastro reserva'}${(x.des||[]).length?` · sobe porque ${listaNomes(x.des)}, à frente na lista, ${x.des.length>1?'saíram':'saiu'} da fila`:''}</span>${pretendeDesistir(x.pessoa)?desPill(x.pessoa):''}${x.pessoa&&x.pessoa.finalFila?ffPill(x.pessoa):''}</li>`).join('')}</ol></div>`:'';
   document.getElementById('filaCompletaTit').textContent=`Ver a fila completa (${total} chamadas), com animação e o motivo de cada chamada`;
 }function desenharCenario(){
   const el=document.getElementById('filaCenario');el.hidden=FS.modo!=='livre';if(el.hidden)return;
@@ -3275,7 +3402,8 @@ function desenharNumeros(vi,totVI){
   el.querySelectorAll('input').forEach(i=>i.oninput=()=>{FS.cen[i.dataset.t][i.dataset.m]=Math.max(0,Math.min(+i.max,parseInt(i.value)||0));desenharFila(false)});
 }
 function desenharFila(cenarioTambem){
-  pararFila();if(cenarioTambem)desenharCenario();
+  pararFila();if(cenarioTambem)desenharCenario();gravarHashFila();
+  document.getElementById('filaLink').hidden=FS.modo!=='real';
   // Opção do final da fila: só com os aprovados; mostra quantos indicaram neste cargo e estado
   {const box=document.getElementById('filaFFBox'),cb=document.getElementById('filaFF');box.hidden=FS.modo!=='real';
     const n=FS.modo==='real'?DATA.filter(d=>d.cargo===FS.cargo&&d.uf===FS.uf&&ffPend(d)).length:0;
@@ -3293,7 +3421,7 @@ function desenharFila(cenarioTambem){
   const porSlot=MOD_F.filter(m=>vi[m]).map(m=>`<span class="mod ${modCls(m)}">${modSig(m)}</span> ${vi[m]}`).join(' ');
   const resumoRev=revs.length?(()=>{const g=d3.rollups(revs,v=>v.length,x=>x.slot+'>'+x.lista);return ' Vagas que passaram de uma cota para outra: '+g.map(([k,n])=>{const [a,b]=k.split('>');return `${n} de ${modSig(a)} → ${modSig(b)}`}).join(', ')+'.'})():'';
   document.getElementById('filaResumo').innerHTML=!filaAtual.length?'Informe pelo menos uma vaga.':
-    `<b>${totVI} vaga(s) imediata(s)</b> (${porSlot}) e <b>${totVI*3}</b> no cadastro reserva: ${filaAtual.length} chamadas ao todo, com ${ap} aprovado(s).${resumoRev}${vazias?` ${vazias} vaga(s) ficariam sem candidato.`:''}`;
+    `<b>${totVI} ${pl(totVI,'vaga imediata','vagas imediatas')}</b> (${porSlot}) e <b>${totVI*3}</b> no cadastro reserva: ${filaAtual.length} chamadas ao todo, com ${ap} ${pl(ap,'aprovado','aprovados')}.${resumoRev}${vazias?` ${vazias} ${pl(vazias,'vaga ficaria','vagas ficariam')} sem candidato.`:''}`;
   const lis=[];
   filaAtual.forEach((x,i)=>{
     if(i===totVI&&totVI)lis.push('<li class="divisor">Fim das vagas imediatas · cadastro reserva</li>');
@@ -3382,7 +3510,7 @@ function montarPistas(vi,listas,totVI){
   // quem desistiu (ou pretende, com a opção ligada) fica na faixa, riscado: a vaga foi para o próximo da lista
   const fora=new Set(filaAtual.flatMap(x=>x.des||[]));
   const cols=ordem.map(m=>{const ps=listas[m]||[];
-    return `<div class="pst-col ${modCls(m)}" data-m="${m}"><header><span class="mod ${modCls(m)}">${modSig(m)}</span><span>${vi[m]||0} vaga(s) imed.</span></header>
+    return `<div class="pst-col ${modCls(m)}" data-m="${m}"><header><span class="mod ${modCls(m)}">${modSig(m)}</span><span>${vi[m]||0} ${pl(vi[m]||0,'vaga imed.','vagas imed.')}</span></header>
       <div class="pst-tks">${ps.length?ps.map((p,i)=>`<span class="tk ${modCls(m)}${fora.has(p)?' fora':''}" data-m="${m}" data-i="${i}" title="${esc(p.ini)}${textoSituacao(p)?' · '+textoSituacao(p):''}${fora.has(p)?' · saiu da fila: a vaga segue para o próximo da lista':''}">${p.ficticio?(i+1)+'º':p.rankUF+'º'}${bolinhas(p)}</span>`).join(''):'<span class="vazio-col">sem aprovados</span>'}</div></div>`}).join('');
   const slots=filaAtual.map((x,i)=>`<span class="slot${i===totVI-1&&totVI<filaAtual.length?' fimvi':''}" data-k="${x.k}">${x.k}</span>`).join('');
   document.getElementById('pistas').innerHTML=`<div class="pst-cols" style="--n:${ordem.length}">${cols}</div>
@@ -3592,7 +3720,7 @@ function desenharPerfilDocs(){
 function desenharDocs(){
   const G=itensDocs(),todos=G.flatMap(g=>g.itens),feitos=todos.filter(i=>DP.ok[i.id]).length;
   document.getElementById('docBarra').style.width=(todos.length?feitos/todos.length*100:0)+'%';
-  document.getElementById('docProgTxt').innerHTML=`<b>${feitos} de ${todos.length}</b> documento(s) separados. Clique em cada item para marcar.`;
+  document.getElementById('docProgTxt').innerHTML=`<b>${feitos} de ${todos.length}</b> ${pl(feitos,'documento separado','documentos separados')}. Clique em cada item para marcar.`;
   document.getElementById('docLista').innerHTML=G.map(g=>`<div class="doc-grupo"><h3>${g.t}${g.sub?`<small>${esc(g.sub)}</small>`:''}</h3>
     ${g.itens.map(i=>`<label class="doc${DP.ok[i.id]?' ok':''}"><input type="checkbox" data-id="${i.id}" ${DP.ok[i.id]?'checked':''}><span class="t">${esc(i.t)}<i>(${refDoc(i.item)})</i></span>
       <span class="d">${i.d}</span>${i.tags.length?`<span class="tags">${i.tags.map(x=>`<span class="tg ${x.c}">${esc(x.t)}</span>`).join('')}</span>`:''}</label>`).join('')}
@@ -3628,7 +3756,7 @@ async function iniciarUnidades(){
     UN.mun=geoms.filter(g=>siglas.has(unChave(g.properties.n,g.properties.uf))).map(virar).map(f=>{f.busca=normBusca(`${f.n} ${f.uf} ${unNomeUF(f.uf)} ${f.siglas.join(' ')}`);f.d=path(f);f.c=path.centroid(f);return f})
       .sort((a,b)=>a.n.localeCompare(b.n,'pt-BR'));
     document.getElementById('unResumo').textContent=`${r.unidades.length} unidades em ${UN.mun.length} municípios, em todos os estados e no Distrito Federal.`;
-    document.getElementById('unBusca').oninput=function(){UN.q=normBusca(this.value);desenharUnLista();const n=document.querySelectorAll('#unLista .un-it').length;anunciar(this.value.trim()?(n?`${n} município(s) encontrado(s)`:'Nenhuma unidade encontrada'):'')};
+    document.getElementById('unBusca').oninput=function(){UN.q=normBusca(this.value);desenharUnLista();const n=document.querySelectorAll('#unLista .un-it').length;anunciar(this.value.trim()?(n?`${n} ${pl(n,'município encontrado','municípios encontrados')}`:'Nenhuma unidade encontrada'):'')};
     // Voltar um nível: do estado para o macropolo, do macropolo para o Brasil
     document.getElementById('unBrasil').onclick=()=>UN.uf?unMacro(UN.macro):unMacro('');
     document.getElementById('unMacros').innerHTML=['',...MACROS].map(m=>`<button type="button" data-m="${m}">${m?`<i style="--rc:var(${REG_COR[m]})"></i>${cap(m)}`:'Brasil'}</button>`).join('');
@@ -3775,7 +3903,7 @@ async function gerarPDF(tipo,btn){
       const ordem=t.cols.find(c=>c.k===S[tipo==='tbl1'?'sort1':'sort2'].k);
       pdfDocumento({
         titulo:tipo==='tbl1'?'Lista de aprovados · Concurso CAIXA 2026':`Convocações · ${sub2}`,
-        subtitulo:`${descFiltros()} · ${nf(t.rows.length)} pessoa(s)${ordem?` · ordenado por ${ordem.t.toLowerCase()}`:''}. Dados do painel dos aprovados (resultado homologado no DOU de 26/05/2026 e convocações registradas pela comissão).`,
+        subtitulo:`${descFiltros()} · ${nf(t.rows.length)} ${pl(t.rows.length,'pessoa','pessoas')}${ordem?` · ordenado por ${ordem.t.toLowerCase()}`:''}. Dados do painel dos aprovados (resultado homologado no DOU de 26/05/2026 e convocações registradas pela comissão).`,
         head:['Nº',...t.cols.map(c=>c.t)],
         body:t.rows.map((r,i)=>[String(i+1),...t.cols.map(c=>{let v=textoPDF(c.f?c.f(r):r[c.k]);return c.k==='conv'?v.replace(/ presumida$/,' (presumida)'):v})]),
         colMod:[t.cols.findIndex(c=>c.k==='lista')+1],colStatus:t.cols.findIndex(c=>c.k==='conv')+1,
@@ -3800,7 +3928,7 @@ async function gerarPDF(tipo,btn){
         return [`${x.k}ª`,x.vi?'Imediata':'Reserva',sigla(m)+(x.rev?` (vaga de ${sigla(x.slot)})`:''),p?(p.ficticio?p.ini:p.ini):'sem candidato aprovado',
           p&&!p.ficticio?`${p.rankUF}º`:'–',st.txt||'–',textoPDF(porQue(x))]});
       pdfDocumento({titulo:real?`Fila simulada de convocação · ${FS.cargo} · ${FS.uf}`:'Fila simulada de convocação · cenário montado',
-        subtitulo:real?`${filaAtual.filter(x=>x.vi).length} vaga(s) imediata(s) e ${filaAtual.filter(x=>!x.vi).length} no cadastro reserva, com os aprovados do resultado homologado.`
+        subtitulo:real?`${(n=>`${n} ${pl(n,'vaga imediata','vagas imediatas')}`)(filaAtual.filter(x=>x.vi).length)} e ${filaAtual.filter(x=>!x.vi).length} no cadastro reserva, com os aprovados do resultado homologado.`
           :`Cenário: vagas imediatas ${MOD_F.filter(m=>FS.cen.vi[m]).map(m=>`${sigla(m)} ${FS.cen.vi[m]}`).join(', ')||'nenhuma'}; aprovados ${MOD_F.filter(m=>FS.cen.ap[m]).map(m=>`${sigla(m)} ${FS.cen.ap[m]}`).join(', ')||'nenhum'}.`,
         aviso:AVISO_SIM,head:['Chamada','Bloco','Modalidade','Pessoa','Posição no estado','Situação','Por que nesta posição'],body,
         colMod:[2],colStatus:5,colunas:{0:{cellWidth:16,halign:'right'},1:{cellWidth:18},2:{cellWidth:28},3:{cellWidth:62},4:{cellWidth:20,halign:'center'},5:{cellWidth:32}},
@@ -3828,6 +3956,9 @@ document.addEventListener('click',e=>{const b=e.target.closest('.pdfbtn');if(b)g
 // Sem horário exato, use o período no lugar da hora: madrugada, manha, tarde ou noite.
 // Tipos: novo, melhoria, correcao, dados. Só o que interessa ao público (nada interno da comissão).
 const NOVIDADES=[
+  ['2026-12-02 19:30','novo','Link direto para a sua fila','Na aba Fila, o botão "Copiar link desta fila" copia um endereço que já abre o cargo e o estado escolhidos. Dá para mandar no grupo ou salvar nos favoritos.'],
+  ['2026-12-02 19:30','melhoria','Painel mais confortável no celular','No celular, os textos ficaram maiores e os botões e campos, mais fáceis de tocar. A página de Privacidade ganhou um índice e explica como pedir para aparecer só pelas iniciais, com um botão que já abre o pedido.'],
+  ['2026-12-02 19:30','melhoria','Mapas em nova cor e rodapé reorganizado','Os mapas do Panorama e das Convocações agora usam tons de verde-petróleo, que não se confundem com as cores das vagas imediatas, do cadastro reserva e dos convocados. O rodapé foi reorganizado: os links ficam no alto, seguidos dos membros da comissão e do aviso legal.'],
   ['2026-12-01 22:30','novo','Página inicial: procure o seu nome','O painel agora abre numa página só para a pergunta principal: digite o seu nome e veja em qual chamada você seria convocado, no seu cargo e estado, pela simulação da comissão. A busca olha todos os cargos e estados, e a aba "Início" leva de volta a ela.'],
   ['2026-12-01 22:30','melhoria','Visual mais limpo e abas reorganizadas','O painel ganhou um visual mais leve, com menos caixas e cores, e um tema escuro mais suave. A aba "Vagas e regras" virou "Fila e regras", e a explicação de como a fila é montada ganhou uma figura animada, com botões para avançar chamada por chamada.'],
   ['2026-11-19 12:00','melhoria','Filtros num botão só','No computador, a cota, o cargo e a macrorregião ficam agora no botão "Filtros", à direita da barra. A barra cabe numa linha, os menus mostram o nome inteiro e o botão indica quantos filtros estão ativos. Há também um botão para limpar os filtros.'],
@@ -4085,7 +4216,7 @@ const TOUR=[
   {s:['#ntcBtn'],t:'Notícias da comissão',x:['Avisos publicados pela comissão, como novas rodadas de convocação, com a importância e o assunto de cada um. O número vermelho mostra quantas você ainda não leu.','Os avisos importantes aparecem sozinhos no meio da tela quando você abre o painel.']},
   {s:['#novidBtn'],t:'Novidades',x:['O histórico de atualizações do painel. O ponto azul aparece quando há novidade que você ainda não viu.']},
   {s:['#tema'],t:'Modo claro e escuro',x:['Troque a aparência do painel quando quiser.']},
-  {s:['footer .rodape-acoes','footer .autor'],t:'Fale com a comissão',x:['No rodapé ficam os botões <b>Fale com a comissão</b>, para dúvidas, sugestões e correções, e <b>Acesso da comissão</b>, a área restrita dos membros.']},
+  {s:['footer .rodape-acoes'],t:'Fale com a comissão',x:['No rodapé ficam <b>Fale com a comissão</b>, para dúvidas, sugestões e correções, a página de <b>Privacidade</b> e o <b>Acesso da comissão</b>, a área restrita dos membros.']},
   {s:['footer .membros'],t:'Quem faz o painel',x:['Estes são os membros da Comissão de Aprovados, todos aprovados no concurso, com o cargo e o polo de cada um. São eles que conferem as convocações e mantêm o painel atualizado.','Pronto! Sempre que quiser rever, clique em <b>Tour</b> no topo da página.']}
 ];
 const TU={i:0,ativo:false,abaIni:'panorama',luz:null,pop:null,bloq:null};
@@ -4197,8 +4328,13 @@ function convidarTour(){
 /* ---------- Fale com a comissão ---------- */
 // Grava a mensagem no banco (enviar_mensagem) e pede o aviso por e-mail à função avisar-mensagem.
 // O campo "site" fica invisível: só robôs o preenchem.
-const ASSUNTOS=['Dúvida sobre o painel','Dúvida sobre o concurso ou a convocação','Correção de dados no painel','Sugestão','Imprensa','Outro assunto'];
+const ASSUNTOS=['Dúvida sobre o painel','Dúvida sobre o concurso ou a convocação','Correção de dados no painel','Aparecer só pelas iniciais','Sugestão','Imprensa','Outro assunto'];
 const C={nome:'',email:'',assunto:'',msg:'',ok:false,erro:'',enviando:false,feito:false,aberto:0};
+// Link da página de Privacidade: ./?assunto=iniciais#contato já escolhe o assunto e sugere o texto
+if(new URLSearchParams(location.search).get('assunto')==='correcao'){C.assunto='Correção de dados no painel';
+  C.msg='Nome como está na homologação: \nCargo e polo (estado): \nO que precisa ser corrigido: '}
+if(new URLSearchParams(location.search).get('assunto')==='iniciais'){C.assunto='Aparecer só pelas iniciais';
+  C.msg='Peço para aparecer no painel só pelas iniciais.\nNome como está na homologação: \nCargo: \nPolo (estado): '}
 function desenharContato(){
   const el=document.getElementById('contatoCorpo');
   if(C.feito){
@@ -4216,7 +4352,7 @@ function desenharContato(){
     <div class="campo"><label for="cAss">Assunto</label><select id="cAss"><option value="">Escolha…</option>${ASSUNTOS.map(a=>`<option ${a===C.assunto?'selected':''}>${a}</option>`).join('')}</select></div>
     <div class="campo"><label for="cMsg">Mensagem</label><textarea id="cMsg" maxlength="4000" rows="6">${esc(C.msg)}</textarea></div>
     <div class="campo" style="position:absolute;left:-9999px" aria-hidden="true"><label for="cSite">Não preencha</label><input type="text" id="cSite" tabindex="-1" autocomplete="off"></div>
-    <label class="check"><input type="checkbox" id="cOk" ${C.ok?'checked':''}><span>Autorizo a comissão a usar meu nome e e-mail apenas para responder a esta mensagem. Nada disso aparece no painel, e a mensagem é apagada depois de 6 meses. <a href="privacidade.html" target="_blank" rel="noopener">Privacidade</a></span></label>
+    <label class="check"><input type="checkbox" id="cOk" ${C.ok?'checked':''}><span>Autorizo a comissão a usar meu nome e e-mail apenas para responder a esta mensagem. Nada disso aparece no painel, e a mensagem é apagada depois de 6 meses. <a href="privacidade.html?de=form" target="_blank" rel="noopener">Privacidade</a></span></label>
     ${C.erro?`<div class="erro" role="alert">${ico('flag')}<span>${esc(C.erro)}</span></div>`:''}
     <div class="btns"><button class="btn" type="submit" ${C.enviando?'disabled':''}>${C.enviando?'Enviando…':'Enviar mensagem'}</button></div></form>`;
   const g=id=>document.getElementById(id);
@@ -4326,7 +4462,7 @@ function rodape(quando,copia){
     // Links diretos: #solicitacoes (ou o antigo #informar) e #grupo (já abre o pedido de entrada no grupo)
     if(['#informar','#solicitacoes','#grupo'].includes(location.hash)){S.tab='form';F.intencao=location.hash==='#grupo'?'grupo':'convocacao'}
     if(location.hash==='#contato')S.tab='contato';
-    if(location.hash==='#vagas')S.tab='vagas';
+    if(location.hash.split('/')[0]==='#vagas'){S.tab='vagas';lerHashFila()}
     if(location.hash==='#documentos')S.tab='docs';
     if(location.hash==='#unidades')S.tab='unidades';
     if(location.hash==='#convocacoes')S.tab='conv';

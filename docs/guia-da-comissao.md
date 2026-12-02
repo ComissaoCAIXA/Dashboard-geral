@@ -7,19 +7,25 @@ Endereço: `https://comissaocaixa.github.io/Dashboard-geral/comissao.html`
 - **Entrar:** digite seu e-mail e clique no link que chega por e-mail (sem senha), ou digite o
   código de números que vem no mesmo e-mail (útil quando o link abre em outro aparelho).
   Só entra quem está na tabela `comissao` com `ativo` marcado.
+- **Abas:** a área abre em **Pedidos pendentes**. Depois vêm Mensagens, Aprovados, Notícias, Grupo,
+  Métricas, Backups e Histórico. Dá para abrir direto numa aba pelo endereço: `comissao.html#msgs`,
+  `#aprov`, `#ntc`, `#grupo`, `#met`, `#bkp` ou `#hist`. No teclado, as setas trocam de aba.
 - **Mensagens:** o que chega pelo **Fale com a comissão** (link no rodapé do painel, ou
   `.../Dashboard-geral/#contato`). Cada mensagem também chega no e-mail da comissão; use
   **Responder** no e-mail (a resposta vai direto para a pessoa) e depois clique em
   **Marcar como respondida**. Se aparecer o alerta "o aviso não chegou ao e-mail", responda pelo botão
   **Responder por e-mail** da própria mensagem. Limite: 3 mensagens por visitante a cada hora.
-- **Métricas** (primeira aba): quantos visitantes o painel teve por dia, pessoas novas, dispositivo
+  O botão **Apagar** fica no fim da fileira, afastado dos outros, para não ser clicado por engano.
+- **Métricas:** quantos visitantes o painel teve por dia, pessoas novas, dispositivo
   (celular, tablet, computador), abas mais vistas, o que as pessoas fazem (buscas no simulador, PDFs,
   solicitações, tour, notícias), estados mais consultados e leituras de cada notícia. Escolha 7, 30 ou
   90 dias. São contadores sem dados pessoais; números aproximados, bons para ver a tendência. A contagem
   começou em 16/10/2026.
 - **Pedidos pendentes:** cada pedido mostra protocolo, o que a pessoa informou, os dados completos
   dela e alertas automáticos. Confira pelo WhatsApp e clique em **Aprovar** ou **Não aprovar**
-  (a resposta opcional aparece para o aprovado na consulta do protocolo).
+  (a resposta opcional aparece para o aprovado na consulta do protocolo). A decisão só é gravada
+  depois de **10 segundos**: nesse tempo aparece o botão **Desfazer**, que cancela e deixa o pedido
+  pendente. Se tentar fechar a página durante a contagem, o navegador avisa.
   - **Vários pedidos no mesmo envio:** a pessoa pode marcar mais de uma opção (ex.: correção de dados +
     final da fila). Recebe um protocolo só, mas cada pedido aparece separado, com a etiqueta
     "envio com N pedidos", e é aprovado ou recusado separadamente. Também pode enviar pedidos novos com
