@@ -36,6 +36,10 @@ h2{font-size:15px;margin:0 0 4px}
 .btn:disabled{opacity:.5;cursor:default}
 input[type=text],input[type=email],input[type=date],input[type=time],select,textarea{font:inherit;font-size:15px;padding:9px 11px;border:1px solid var(--border);border-radius:6px;background:var(--surface);color:var(--ink);width:100%}
 textarea{min-height:60px;resize:vertical}
+.resp-rot{display:block;font-size:13px;font-weight:600;color:var(--ink2);margin:10px 0 4px}
+.resp-cx{width:100%;box-sizing:border-box}
+.resp-env{margin:8px 0 4px;font-size:13px;color:var(--ink2)}
+.resp-env .resp-txt{margin-top:6px;padding:8px 12px;border-left:3px solid var(--border);white-space:pre-wrap;color:var(--ink)}
 label.rot{display:block;font-weight:600;font-size:13px;margin:10px 0 5px}
 .linha{display:flex;gap:8px;flex-wrap:wrap}.linha>input{flex:1;min-width:200px}
 .busca{max-width:360px;min-width:200px;flex:1}
@@ -334,7 +338,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--s1);outline-offset:
 
     <div id="pMsgs" role="tabpanel" aria-labelledby="t-msgs" hidden>
       <div class="linha" style="justify-content:space-between;align-items:center;margin-bottom:10px">
-        <p class="note" style="margin:0">Mensagens do "Fale com a comissão". Cada uma também chega no e-mail da comissão: responda por lá e marque aqui como respondida.</p>
+        <p class="note" style="margin:0">Mensagens do "Fale com a comissão". Escreva a resposta aqui e ela vai por e-mail para a pessoa, pelo Gmail da comissão, e fica guardada na mensagem. Quem preferir pode responder pelo próprio e-mail e marcar como respondida.</p>
         <input type="text" id="mBusca" aria-label="Buscar mensagens" class="busca" placeholder="Buscar nome, e-mail, assunto ou texto" autocomplete="off">
         <select id="mFiltro" aria-label="Quais mensagens mostrar" style="width:auto"><option value="Nova">Não respondidas</option><option value="Respondida">Respondidas</option><option value="">Todas</option></select>
       </div>
@@ -896,14 +900,30 @@ async function carregarMsgs(){
     <div class="nome">${esc(m.nome)}</div>
     <p style="margin:0 0 6px"><a href="${resp}">${esc(m.email)}</a></p>
     <div class="obs">${esc(m.mensagem)}</div>
-    ${m.status==='Respondida'?`<p class="note">Marcada como respondida por ${esc(m.respondida_por||'–')} em ${dhBR(m.respondida_em)}.</p>`:''}
+    ${m.resposta?`<div class="resp-env"><b>Resposta enviada por e-mail</b> por ${esc(m.resposta_por||'–')} em ${dhBR(m.resposta_em)}:<div class="resp-txt">${esc(m.resposta)}</div></div>`
+      :m.status==='Respondida'?`<p class="note">Marcada como respondida por ${esc(m.respondida_por||'–')} em ${dhBR(m.respondida_em)}.</p>`:''}
+    ${m.status==='Nova'&&!m.resposta?`<label class="resp-rot" for="resp${m.id}">Resposta para ${esc(String(m.nome).trim().split(/\s+/)[0])}</label>
+    <textarea id="resp${m.id}" class="resp-cx" rows="4" maxlength="5000" placeholder="Escreva a resposta. Ela vai por e-mail com a saudação, a assinatura da comissão e a mensagem original."></textarea>`:''}
     ${!m.aviso_enviado&&m.status==='Nova'?`<div class="alerta">⚠ O aviso desta mensagem não chegou ao e-mail da comissão${m.aviso_erro?` (${esc(m.aviso_erro)})`:''}. Responda pelo botão abaixo.</div>`:''}
-    <div class="acoes">${m.status==='Nova'?`<a class="btn sec" style="text-decoration:none" href="${resp}">Responder por e-mail</a><button class="btn ok" data-a="Respondida">Marcar como respondida</button>`:'<button class="btn sec" data-a="Nova">Voltar para não respondida</button>'}
+    <div class="acoes">${m.status==='Nova'?`<button class="btn ok" data-a="enviar">Enviar resposta por e-mail</button><a class="btn sec" style="text-decoration:none" href="${resp}">Responder pelo meu e-mail</a><button class="btn sec" data-a="Respondida">Marcar como respondida</button>`:'<button class="btn sec" data-a="Nova">Voltar para não respondida</button>'}
       <button class="btn nao apagar-msg" data-a="apagar">Apagar</button></div>
     <div class="ret"></div></div>`}).join('');
   el.querySelectorAll('button[data-a]').forEach(b=>b.onclick=async()=>{
     const card=b.closest('.pedido'),a=b.dataset.a;
     if(a==='apagar'&&!confirm('Apagar esta mensagem de vez? Não dá para desfazer.'))return;
+    if(a==='enviar'){
+      const cx=card.querySelector('.resp-cx'),texto=(cx?.value||'').trim(),ret=card.querySelector('.ret');
+      if(texto.length<2){msg(ret,'erro','Escreva a resposta antes de enviar.');cx?.focus();return}
+      const nome=card.querySelector('.nome')?.textContent||'a pessoa',email=card.querySelector('p a')?.textContent||'';
+      if(!confirm(`Enviar esta resposta por e-mail para ${nome}${email?` (${email})`:''}?
+
+O e-mail sai pelo Gmail da comissão e não dá para desfazer o envio.`))return;
+      card.querySelectorAll('button,textarea').forEach(x=>x.disabled=true);msg(ret,'info','Enviando…');
+      let r;try{const {data,error}=await SB.functions.invoke('responder-mensagem',{body:{id:+card.dataset.id,resposta:texto}});
+        r=error?{ok:false,erro:(await error.context?.json?.().catch(()=>null))?.erro||'Não foi possível enviar. Confira a conexão e tente de novo.'}:data}
+      catch(_){r={ok:false,erro:'Não foi possível enviar. Confira a conexão e tente de novo.'}}
+      if(!r?.ok){msg(ret,'erro',r?.erro||'Não foi possível enviar.');card.querySelectorAll('button,textarea').forEach(x=>x.disabled=false);return}
+      msg(ret,'ok','Resposta enviada.');setTimeout(carregarMsgs,900);return}
     card.querySelectorAll('button').forEach(x=>x.disabled=true);
     const {data,error}=await SB.rpc('comissao_mensagem',{p_id:+card.dataset.id,p_acao:a});
     if(error||!data.ok){msg(card.querySelector('.ret'),'erro',error?erroPT(error):data.erro);card.querySelectorAll('button').forEach(x=>x.disabled=false);return}

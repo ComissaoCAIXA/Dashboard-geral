@@ -422,6 +422,44 @@ body.mod-solido .mod::before{display:none}
 .fila .ok{color:var(--good);font-weight:700}
 .fila .vazia{color:var(--muted);font-style:italic;font-weight:400}
 .tag-rev{display:inline-block;font-size:11px;font-weight:600;padding:0 6px;border-radius:4px;border:1px dashed var(--muted);color:var(--ink2)}
+.mf-ctl{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:2px 0 10px}
+.mf-mods{margin:0}
+.mf-mods button{white-space:nowrap}
+@media (max-width:620px){.mf-ctl select{flex:1 1 100%}.mf-mods{display:flex;flex-wrap:wrap;width:100%}.mf-mods button{flex:1 1 auto}}
+.mf-resumo{font-size:13.5px;color:var(--ink2);margin:0 0 10px;line-height:1.55}
+.mf-mods .note{margin-left:6px}
+.mf-tabw{border:1px solid var(--border);border-radius:6px;overflow:hidden}
+.mf-tab{width:100%;border-collapse:collapse;font-size:13.5px}
+.mf-tab th{text-align:left;font-size:12px;font-weight:600;color:var(--muted);padding:9px 12px;border-bottom:1px solid var(--border);background:var(--surface)}
+.mf-tab td{padding:9px 12px;border-bottom:1px solid var(--grid);vertical-align:middle;color:var(--ink2)}
+.mf-tab tbody tr:last-child td{border-bottom:0}
+.mf-tab .k{font:700 13px ui-monospace,Consolas,monospace;color:var(--ink);width:1%;white-space:nowrap}
+.mf-tab .quem{color:var(--ink);font-weight:600}
+.mf-tab .uf{font:600 12.5px ui-monospace,Consolas,monospace;color:var(--ink2)}
+.mf-tab .ok{color:var(--good);font-weight:650}
+.mf-tab tr.mf-fora .quem{font-weight:500;color:var(--ink2)}
+.mf-tab tr.mf-fora .k{color:var(--muted)}
+.mf-tab tr.mf-prox td{background:var(--wash)}
+.mf-tab tr.mf-prox td:first-child{box-shadow:inset 3px 0 0 var(--s1)}
+.mf-tab .so-cel{display:none}
+.mf-tab .mf-tag{display:inline-block;margin-left:8px;font-size:11.5px;font-weight:650;color:var(--s1)}
+@media (max-width:620px){
+  .mf-tab thead{display:none}
+  .mf-tab,.mf-tab tbody{display:block}
+  .mf-tab tr{display:grid;grid-template-columns:44px 1fr;gap:2px 8px;padding:10px 12px;border-bottom:1px solid var(--grid)}
+  .mf-tab tbody tr:last-child{border-bottom:0}
+  .mf-tab td{padding:0;border:0}
+  .mf-tab td.k{grid-row:span 3}
+  .mf-tab .so-pc{display:none}
+  .mf-tab .so-cel{display:inline}
+  .mf-tab td.c-st{grid-column:2;font-size:13px}
+  .mf-tab tr.mf-prox{background:var(--wash);box-shadow:inset 3px 0 0 var(--s1)}
+  .mf-tab tr.mf-prox td{background:none}
+  .mf-tab tr.mf-prox td:first-child{box-shadow:none}
+  .mf-tab td.c-meta{grid-column:2;font-size:13px}
+}
+.mf-mais{margin-top:10px}
+.mf-como{margin-top:14px}
 .fila .divisor{grid-column:1/-1;display:flex;align-items:center;gap:10px;border:0;background:none;padding:6px 0;font-size:12px;font-weight:700;color:var(--ink2);text-transform:uppercase;letter-spacing:.05em}
 .fila .divisor::before,.fila .divisor::after{content:"";flex:1;border-top:1px dashed var(--axis)}
 .aviso-topo{margin:12px 0 4px;border:1px solid color-mix(in srgb,var(--s5) 55%,transparent);background:color-mix(in srgb,var(--s5) 9%,transparent);border-radius:8px;padding:12px 14px;font-size:13px;line-height:1.55;color:var(--ink2)}
@@ -827,9 +865,9 @@ body.sobrio .tw tr{border-radius:6px}
   .tw td[data-l="Convocado"]{grid-column:1/-1}
 }
 /* ---------- Alturas padronizadas dos controles ----------
-   40px: barra do topo (abas, visão detalhada, filtros) e cabeçalho.
-   36px: controles dentro dos cards (seletores de indicador, PDF, menus de cargo/estado, botões do simulador). */
-:root{--ctl:40px;--ctl-sm:36px}
+   Uma altura só em todo o painel, para os controles lado a lado ficarem alinhados:
+   40px no computador (barra do topo, menus, buscas, botões de opção, PDF) e 44px no celular. */
+:root{--ctl:40px;--ctl-sm:40px}
 #bar .tabs{height:var(--ctl);padding:3px;align-items:stretch}
 #bar .tabs button{padding-top:0;padding-bottom:0;display:inline-flex;align-items:center}
 #bar .det-tgl{height:var(--ctl);padding-top:0;padding-bottom:0;display:inline-flex;align-items:center}
@@ -863,10 +901,12 @@ body.sobrio .tw tr{border-radius:6px}
   .f-pe button{font:inherit;font-size:13px;font-weight:600;border:1px solid var(--border);background:var(--surface);color:var(--ink2);border-radius:8px;padding:6px 12px;cursor:pointer}
   .f-pe button:hover{color:var(--ink)}
 }
-main .card .seg{height:var(--ctl-sm);display:inline-flex;align-items:stretch}
+main .card .seg{height:var(--ctl-sm);display:inline-flex;align-items:stretch;box-sizing:border-box}
 main .card .seg button{padding-top:0;padding-bottom:0;display:inline-flex;align-items:center;justify-content:center}
 .pdfbtn{height:var(--ctl-sm);padding:0 12px}
 #quadroCargo,.fila-ctl select{height:var(--ctl-sm)}
+main .card select,main .card input[type=search],main .card input[type=text],main .card input[type=date],main .card input[type=time],main .card input[type=number],main .card input[type=tel],main .card input[type=email]{height:var(--ctl-sm);box-sizing:border-box}
+main .card select{padding-top:0;padding-bottom:0}
 .fila-ctl .seg{height:var(--ctl-sm)}
 .fila-play .btn{height:var(--ctl-sm);padding-top:0;padding-bottom:0}
 /* ---------- Vagas e regras no celular ---------- */
@@ -1148,7 +1188,7 @@ input.busca-lista,.hd .busca-lista,.fila-dupla .busca-lista{-webkit-appearance:n
 input.busca-lista::placeholder{color:var(--muted);opacity:1}
 input.busca-lista:hover{border-color:var(--axis)}
 input.busca-lista:focus,input.busca-lista:focus-visible{outline:none;border-color:var(--ink2);box-shadow:0 0 0 3px color-mix(in srgb,var(--s1) 18%,transparent)}
-input.busca-lista.busca-grande{height:42px!important;font-size:14.5px!important;padding-left:34px}
+input.busca-lista.busca-grande{height:var(--ctl)!important;font-size:14.5px!important;padding-left:34px}
 .un-busca{margin-bottom:12px}
 /* Auditoria: acessibilidade */
 .sr{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
@@ -1494,6 +1534,7 @@ footer .rod-legal #foot{margin-top:4px;color:var(--muted)}
   /* alvos de toque */
   .tabs>button,header .acao,header .tema,#menuBtn,#ntcBtn,#tourBtn,#novidBtn,#tema{min-height:44px}
   .seg>button,main .card .seg button,.pager>button,.un-macros>button,.rchip{min-height:44px}
+  main .card .seg:not(.mf-mods):not(.levas .seg)>button{min-height:0}
   .un-lista>button{min-height:44px}
   input[type=search],input[type=text],input[type=email],input[type=tel],select,textarea{min-height:44px;font-size:16px}
   .perfil .opc label{height:auto;min-height:44px}
@@ -1765,6 +1806,22 @@ h2,h3{text-wrap:balance}
           </div>
         </details>
       </div>
+    </div>
+
+    <div class="card mf-card" id="mfCard">
+      <div class="hd"><div><h2 id="mfTit">Lista do macropolo</h2>
+        <p class="note">Ordem de classificação no macropolo, por cargo. É por ela que a CAIXA chama alguém de outro estado quando um estado fica sem candidatos.</p></div></div>
+      <div class="mf-ctl"><select id="mfCargo" aria-label="Cargo"></select><select id="mfMacro" aria-label="Macropolo"></select><div class="seg mf-mods" id="mfMods" role="group" aria-label="Escolher a lista do macropolo"></div></div>
+      <p class="mf-resumo" id="mfResumo" aria-live="polite"></p>
+      <div class="mf-tabw"><table class="mf-tab"><caption class="sr">Lista do macropolo em ordem de classificação</caption><thead><tr><th scope="col">Nº no macropolo</th><th scope="col">Nome</th><th scope="col">Estado</th><th scope="col">Posição no estado</th><th scope="col">Vaga</th><th scope="col">Situação</th></tr></thead><tbody id="mfLista"></tbody></table></div>
+      <button type="button" class="btn sec mf-mais" id="mfMais" hidden></button>
+      <details class="memoria mf-como">
+        <summary><span data-i="list"></span>Como funciona a chamada pelo macropolo</summary>
+        <div class="como-feita">
+          <p>Quando um estado fica sem candidatos aprovados para uma vaga, a CAIXA pode chamar alguém de outro estado do mesmo macropolo, seguindo a classificação no macropolo da mesma lista (ampla concorrência, PcD ou cota racial). Cada pessoa pode ser chamada assim uma única vez: se aceitar, sai da lista do seu estado; se recusar, continua nela. <small>Edital nº 01/2025/NS, itens 2.6.2.2 a 2.7</small></p>
+          <p>A lista mostra a ordem da homologação, não uma simulação: não dá para saber quando um estado vai ficar sem candidatos. Os números que faltam na sequência são de pessoas da lista do macropolo que não estão no painel. Quem já foi convocado ou saiu do processo aparece em tom mais claro, porque não é mais chamado por esta lista.</p>
+        </div>
+      </details>
     </div>
 
     <div class="card">
@@ -3252,6 +3309,58 @@ function iniciarVagas(){
   document.getElementById('filaTudo').onclick=()=>{pararFila();mostrarAte(filaAtual.length)};
   ufsFila();desenharFila(true);desenharQuadro(FS.cargo);conferirFila();
 }
+// Lista do macropolo: ordem de classificação no macropolo (class_macro) do cargo, por lista
+const MF={mod:'AC',tudo:false,chave:'',macro:'',cargo:'',ufBase:''};
+function desenharMacro(){
+  const card=document.getElementById('mfCard');
+  if(FS.modo!=='real'){card.hidden=true;return}
+  // Cargo e macropolo começam nos da fila escolhida acima; os seletores deixam trocar
+  if(MF.ufBase!==FS.cargo+'|'+FS.uf){MF.ufBase=FS.cargo+'|'+FS.uf;MF.cargo=FS.cargo;MF.macro=(DATA.find(d=>d.uf===FS.uf)||{}).macro||''}
+  const cargos=[...new Set(DATA.filter(d=>d.classMacro).map(d=>d.cargo))].sort((a,b)=>a.localeCompare(b));
+  if(!cargos.includes(MF.cargo))MF.cargo=cargos[0]||'';
+  const selC=document.getElementById('mfCargo');
+  selC.innerHTML=cargos.map(c=>`<option value="${esc(c)}"${c===MF.cargo?' selected':''}>${esc(c)}</option>`).join('');
+  selC.onchange=()=>{MF.cargo=selC.value;MF.tudo=false;desenharMacro()};
+  const doCargo=DATA.filter(d=>d.cargo===MF.cargo&&d.classMacro);
+  const macros=MACROS.filter(m=>doCargo.some(d=>d.macro===m));
+  if(!macros.includes(MF.macro))MF.macro=macros[0]||'';
+  const macro=MF.macro;
+  const sel=document.getElementById('mfMacro');
+  sel.innerHTML=macros.map(m=>`<option value="${m}"${m===macro?' selected':''}>Macropolo ${esc(cap(m))}</option>`).join('');
+  sel.onchange=()=>{MF.macro=sel.value;MF.tudo=false;desenharMacro()};
+  const doMacro=doCargo.filter(d=>d.macro===macro);
+  card.hidden=!macro||!doMacro.length;if(card.hidden)return;
+  const chave=MF.cargo+'|'+macro;if(chave!==MF.chave){MF.chave=chave;MF.tudo=false}
+  const mods=MOD_F.filter(m=>doMacro.some(d=>d.lista===m));
+  if(!mods.includes(MF.mod))MF.mod=mods.includes('AC')?'AC':mods[0];
+  const nomeMacro=cap(macro);
+  document.getElementById('mfTit').textContent=`Lista do macropolo ${nomeMacro} · ${curto(MF.cargo)}`;
+  const nomeMod={PCD:'PcD',AC:'Ampla concorrência','PPP/PN':'Pessoas negras',PI:'Indígenas',PQ:'Quilombolas'};
+  const seg=document.getElementById('mfMods');
+  seg.innerHTML=mods.map(m=>`<button type="button" data-m="${esc(m)}" aria-pressed="${m===MF.mod}">${esc(nomeMod[m]||modSig(m))} <span class="note">${doMacro.filter(d=>d.lista===m).length}</span></button>`).join('');
+  seg.hidden=mods.length<2;
+  seg.querySelectorAll('button').forEach(b=>b.onclick=()=>{MF.mod=b.dataset.m;MF.tudo=false;desenharMacro()});
+  const lista=doMacro.filter(d=>d.lista===MF.mod).sort((a,b)=>a.classMacro-b.classMacro||a.uf.localeCompare(b.uf));
+  const fora=d=>d.conv||eliminado(d)||desistiu(d);
+  const prox=lista.find(d=>!fora(d));
+  const ufs=[...new Set(lista.map(d=>d.uf))].sort();
+  const conv=lista.filter(d=>d.conv).length,saiu=lista.filter(d=>!d.conv&&(eliminado(d)||desistiu(d))).length;
+  document.getElementById('mfResumo').innerHTML=`<b>${lista.length} ${pl(lista.length,'pessoa','pessoas')}</b> de ${ufs.join(', ')} na lista ${esc(nomeMod[MF.mod]||modSig(MF.mod))} do macropolo ${esc(nomeMacro)}: ${conv} já ${pl(conv,'convocada','convocadas')}${saiu?`, ${saiu} ${pl(saiu,'saiu','saíram')} do processo`:''}. `+
+    (prox?`Se um estado do macropolo ficar sem candidatos nesta lista, a próxima pessoa seria <b>${esc(prox.ini)}</b> (${prox.classMacro}º, ${esc(prox.uf)}), desde que aceite.`:'Todas as pessoas desta lista já foram convocadas ou saíram do processo.');
+  const LIM=12,vis=MF.tudo?lista:lista.slice(0,LIM);
+  document.getElementById('mfLista').innerHTML=vis.map(d=>{
+    const st=d.conv?(d.presumida?'<span class="ok">convocado (presumido)</span>':'<span class="ok">✓ convocado</span>')
+      :eliminado(d)?'<span class="pill p-des">saiu do processo</span>':desistiu(d)?'<span class="pill p-des">desistiu</span>':'<span>aguardando</span>';
+    const tag=d===prox?'<span class="mf-tag">próxima da lista</span>':'';
+    const vaga=d.sit==='VI'?'vaga imediata':'cadastro reserva';
+    // No celular a linha vira um bloco: nome; estado, posição e vaga; situação
+    return `<tr class="${fora(d)?'mf-fora':''}${d===prox?' mf-prox':''}"><td class="k">${d.classMacro}º</td><td class="quem">${esc(d.ini)}</td>`+
+      `<td class="c-meta"><span class="uf">${esc(d.uf)}</span><span class="so-cel"> · ${d.rankUF}º no estado · ${vaga}</span></td>`+
+      `<td class="c-pos so-pc">${d.rankUF}º</td><td class="c-vaga so-pc">${vaga}</td><td class="c-st">${st}${tag}</td></tr>`}).join('');
+  const mais=document.getElementById('mfMais');mais.hidden=lista.length<=LIM;
+  mais.textContent=MF.tudo?'Mostrar menos':`Mostrar a lista inteira (${lista.length})`;
+  mais.onclick=()=>{MF.tudo=!MF.tudo;desenharMacro();if(!MF.tudo)document.getElementById('mfCard').scrollIntoView({block:'nearest'})};
+}
 function ufsFila(){
   const sel=document.getElementById('filaUF');sel.innerHTML='';
   VAGAS.filter(v=>v.cargo===FS.cargo).sort((a,b)=>a.uf.localeCompare(b.uf)).forEach(v=>sel.add(new Option(`${v.uf} · ${v.vi.reduce((s,x)=>s+x,0)} ${pl(v.vi.reduce((s,x)=>s+x,0),'vaga imediata','vagas imediatas')}`,v.uf)));
@@ -3402,7 +3511,7 @@ function desenharNumeros(vi,totVI){
   el.querySelectorAll('input').forEach(i=>i.oninput=()=>{FS.cen[i.dataset.t][i.dataset.m]=Math.max(0,Math.min(+i.max,parseInt(i.value)||0));desenharFila(false)});
 }
 function desenharFila(cenarioTambem){
-  pararFila();if(cenarioTambem)desenharCenario();gravarHashFila();
+  pararFila();if(cenarioTambem)desenharCenario();gravarHashFila();try{desenharMacro()}catch(e){console.warn('lista do macropolo',e)}
   document.getElementById('filaLink').hidden=FS.modo!=='real';
   // Opção do final da fila: só com os aprovados; mostra quantos indicaram neste cargo e estado
   {const box=document.getElementById('filaFFBox'),cb=document.getElementById('filaFF');box.hidden=FS.modo!=='real';
@@ -3956,6 +4065,8 @@ document.addEventListener('click',e=>{const b=e.target.closest('.pdfbtn');if(b)g
 // Sem horário exato, use o período no lugar da hora: madrugada, manha, tarde ou noite.
 // Tipos: novo, melhoria, correcao, dados. Só o que interessa ao público (nada interno da comissão).
 const NOVIDADES=[
+  ['2026-12-02 20:30','novo','Lista do macropolo','Na aba Fila, o novo quadro "Lista do macropolo" mostra a ordem de classificação no macropolo de cada cargo e lista (ampla concorrência, PcD e cotas raciais), com o estado, a posição no estado e a situação de cada pessoa. É por essa lista que a CAIXA pode chamar alguém de outro estado quando um estado fica sem candidatos. Sugestão enviada pelo Fale com a comissão.'],
+  ['2026-12-02 20:30','melhoria','Menus e botões alinhados','Os menus, as buscas e os botões que ficam lado a lado agora têm a mesma altura em todo o painel.'],
   ['2026-12-02 19:30','novo','Link direto para a sua fila','Na aba Fila, o botão "Copiar link desta fila" copia um endereço que já abre o cargo e o estado escolhidos. Dá para mandar no grupo ou salvar nos favoritos.'],
   ['2026-12-02 19:30','melhoria','Painel mais confortável no celular','No celular, os textos ficaram maiores e os botões e campos, mais fáceis de tocar. A página de Privacidade ganhou um índice e explica como pedir para aparecer só pelas iniciais, com um botão que já abre o pedido.'],
   ['2026-12-02 19:30','melhoria','Mapas em nova cor e rodapé reorganizado','Os mapas do Panorama e das Convocações agora usam tons de verde-petróleo, que não se confundem com as cores das vagas imediatas, do cadastro reserva e dos convocados. O rodapé foi reorganizado: os links ficam no alto, seguidos dos membros da comissão e do aviso legal.'],

@@ -11,10 +11,14 @@ Endereço: `https://comissaocaixa.github.io/Dashboard-geral/comissao.html`
   Métricas, Backups e Histórico. Dá para abrir direto numa aba pelo endereço: `comissao.html#msgs`,
   `#aprov`, `#ntc`, `#grupo`, `#met`, `#bkp` ou `#hist`. No teclado, as setas trocam de aba.
 - **Mensagens:** o que chega pelo **Fale com a comissão** (link no rodapé do painel, ou
-  `.../Dashboard-geral/#contato`). Cada mensagem também chega no e-mail da comissão; use
-  **Responder** no e-mail (a resposta vai direto para a pessoa) e depois clique em
-  **Marcar como respondida**. Se aparecer o alerta "o aviso não chegou ao e-mail", responda pelo botão
-  **Responder por e-mail** da própria mensagem. Limite: 3 mensagens por visitante a cada hora.
+  `.../Dashboard-geral/#contato`). Cada mensagem também chega no e-mail da comissão.
+  O jeito mais simples de responder: escreva na caixa **Resposta para…** e clique em
+  **Enviar resposta por e-mail**. O e-mail sai pelo Gmail da comissão, com saudação, assinatura e a
+  mensagem original; a comissão recebe uma cópia oculta. A resposta fica guardada na mensagem (quem
+  enviou e quando), que passa sozinha para "Respondidas", e ninguém consegue responder pelo painel
+  uma segunda vez. Se o e-mail não sair, nada é registrado e dá para tentar de novo.
+  Também dá para usar **Responder pelo meu e-mail** (abre o seu programa de e-mail) e depois
+  **Marcar como respondida**. Limite: 3 mensagens por visitante a cada hora.
   O botão **Apagar** fica no fim da fileira, afastado dos outros, para não ser clicado por engano.
 - **Métricas:** quantos visitantes o painel teve por dia, pessoas novas, dispositivo
   (celular, tablet, computador), abas mais vistas, o que as pessoas fazem (buscas no simulador, PDFs,
